@@ -117,13 +117,13 @@ const fixtures: Fx[] = [
   ['ganesh', 'गणेश आरती | जय गणेश देवा', 'Sanskar TV', true],
   ['krishna', 'कृष्ण भजन | कान्हा जी के भजन', 'Gopal Bhakti', true],
   ['ram', 'राम भजन | श्री राम जय राम', 'Ayodhya Bhakti', true],
-  [undefined, 'भक्ति गीत सुबह के भजन', 'Prabhat Bhakti', true],
+  ['morning-bhakti', 'भक्ति गीत सुबह के भजन', 'Prabhat Bhakti', true],
   // good: Hinglish
   ['hanuman', 'Bajrang Bali Ke Bhajan | Hanuman Ji Special', 'Bhakti Ras', true],
   ['durga', 'Mata Rani Ke Bhajan Jai Mata Di', 'Navratri Songs', true],
   ['shiva', 'Bholenath Ke Bhajan Sawan Special', 'Shiv Bhakti', true],
   ['krishna', 'Kanha Ji Ke Bhajan Radhe Radhe', 'Brij Bhakti', true],
-  [undefined, 'Sabse Mashhoor Bhajan Sangrah', 'Bhakti Gaane', true],
+  ['bhajan', 'Sabse Mashhoor Bhajan Sangrah', 'Bhakti Gaane', true],
   // bad: English
   ['hanuman', 'Hanuman movie reaction by foreigners', 'Funny Guys', false],
   ['hanuman', 'Prank on my mom with fake Hanuman costume', 'Prank Channel', false],
@@ -160,5 +160,94 @@ describe('devotional fixtures', () => {
       const r = evaluate(title, channel, configFor(cat));
       expect(r.allow, `${r.score} ${r.reason}`).toBe(want);
     });
+  });
+});
+
+// Review fixes on PR #5.
+describe('trusted and blocked channels match the whole name', () => {
+  it('a short generic channel name does not match a longer trusted one', () => {
+    const r = evaluate('Funny prank on wife', 'Bhakti', configFor('hanuman'));
+    expect(r.allow).toBe(false);
+    expect(r.engine).not.toBe('whitelist');
+  });
+  it('"TV" does not match "Sanskar TV"', () => {
+    const r = evaluate('Hot girl dance', 'TV', configFor());
+    expect(r.allow).toBe(false);
+    expect(r.engine).not.toBe('whitelist');
+  });
+  it('a channel that merely starts with a trusted name does not pass', () => {
+    const r = evaluate('Tilak Varma 100 runs highlights', 'Tilak Varma Fans', configFor('hanuman'));
+    expect(r.allow).toBe(false);
+    expect(r.engine).not.toBe('whitelist');
+  });
+  it('the exact trusted name still passes, ignoring case and extra spaces', () => {
+    const r = evaluate('Weekly special collection', '  t-series   BHAKTI sagar ', configFor('ganesh'));
+    expect(r.allow).toBe(true);
+    expect(r.engine).toBe('whitelist');
+  });
+  it('a blocked word still drops a video from a trusted channel', () => {
+    const r = evaluate('Funny prank on wife', 'T-Series Bhakti Sagar', configFor('hanuman'));
+    expect(r.allow).toBe(false);
+    expect(r.negativeMatches).toContain('prank');
+  });
+  it('blocked channels need the whole name too', () => {
+    const c = { ...configFor('hanuman'), blacklistedChannels: ['Bad Channel'] };
+    expect(evaluate('Hanuman Chalisa', 'Bad Channel', c).engine).toBe('blacklist');
+    expect(evaluate('Hanuman Chalisa', 'Bad', c).engine).not.toBe('blacklist');
+  });
+});
+
+describe('global mode (search with no category)', () => {
+  const rejected: [string, string][] = [
+    ['Darshan Raval - Ek Tarfa | Official Video', 'T-Series'],
+    ['Godi media ke bhakt ka sach', 'News Desk'],
+    ['The path to financial freedom', 'Money Talks'],
+    ['Attitude status for boys', 'Reels Hub'],
+  ];
+  for (const [title, channel] of rejected) {
+    it(`rejects: ${title}`, () => {
+      expect(evaluate(title, channel, configFor()).allow).toBe(false);
+    });
+  }
+  const accepted: [string, string][] = [
+    ['हनुमान चालीसा | हरिहरन', 'Bhakti Dhara'],
+    ['Shiv Tandav Stotram', 'Sacred Chants'],
+    ['Mahadev status', 'Shiv Bhakti'],
+    ['Sundarkand path in Hindi | Hanuman Ji', 'Bhakti Path'],
+    ['Jai Shri Ram bhajan', 'Ayodhya Bhakti'],
+  ];
+  for (const [title, channel] of accepted) {
+    it(`accepts: ${title}`, () => {
+      const r = evaluate(title, channel, configFor());
+      expect(r.allow, `${r.score} ${r.reason}`).toBe(true);
+    });
+  }
+  it('a signal alone scores 60 and fails the global threshold of 65', () => {
+    const r = evaluate('Beautiful bhajan collection', 'Music Hub', configFor());
+    expect(r.score).toBe(60);
+    expect(r.allow).toBe(false);
+  });
+});
+
+describe('ambiguous deity names', () => {
+  it('Ram Charan movie song is not Ram devotional', () => {
+    expect(evaluate('Ram Charan new movie song', 'Film Songs', configFor('ram')).allow).toBe(false);
+  });
+  it('Uma Thurman interview is not Parvati', () => {
+    expect(evaluate('Uma Thurman interview', 'Talk Show', configFor('parvati')).allow).toBe(false);
+  });
+  it('other common-word names do not pass on their own', () => {
+    expect(evaluate('Hari Singh road trip', 'Travel', configFor('vishnu')).allow).toBe(false);
+    expect(evaluate('Shyam Benegal film retrospective', 'Cinema', configFor('khatu-shyam')).allow).toBe(false);
+    expect(evaluate('Sai Pallavi dance practice', 'Dance', configFor('sai-baba')).allow).toBe(false);
+    expect(evaluate('Krishna Kumar interview', 'Talks', configFor('krishna')).allow).toBe(false);
+    expect(evaluate('Puri travel guide', 'Travel', configFor('jagannath')).allow).toBe(false);
+  });
+  it('they still count when a devotional signal is present', () => {
+    expect(evaluate('Shri Ram Bhajan', 'Bhakti Dhara', configFor('ram')).allow).toBe(true);
+    expect(evaluate('Sai Baba Aarti', 'Sai Bhakti', configFor('sai-baba')).allow).toBe(true);
+    expect(evaluate('Krishna Bhajan', 'Bhakti Dhara', configFor('krishna')).allow).toBe(true);
+    expect(evaluate('Jai Mata Di Bhajan', 'Mata Rani', configFor('vaishno-devi')).allow).toBe(true);
+    expect(evaluate('राम भजन', 'Bhakti', configFor('ram')).allow).toBe(true);
   });
 });
