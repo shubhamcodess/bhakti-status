@@ -17,3 +17,5 @@ keystore.properties
 coverage/
 test-results/
 playwright-report/
+spikes/**/target/
+spikes/**/rustypipe_cache.json
