@@ -1,12 +1,12 @@
 # Phase 0 spike results
 
-**Status: INCOMPLETE. No spike has been run on an Android phone (the APK build is deferred to a CI build once the UI is presentable).** Desktop (macOS) results are below. The agent that wrote this had no Android SDK, NDK, `adb` or device. Only a desktop (macOS) check of S1 was possible. Nothing below should be read as a pass of S0 to S4.
+**Status: INCOMPLETE. S0 and S1 were run on a real phone on 2026-11-28; S2, S3 and S4 have not been.** Desktop (macOS) results are also below. The agent that wrote this had no Android SDK, NDK, `adb` or device. Only a desktop (macOS) check of S1 was possible. Nothing below should be read as a pass of S0 to S4.
 
 | Spike | Result | Evidence |
 |---|---|---|
-| S0 Tauri Android hello-world, APK size, Android and WebView versions | **Not run** | No Android toolchain on the build machine. Owner to run. |
-| S1 `rustypipe` on `aarch64-linux-android` | **Not run on Android.** Desktop-only partial result below | `spikes/s1-rustypipe/` |
-| S2 play stream in WebView `<video>` | **Not run** | Blocked by S0. Also see the muxed-stream finding below. |
+| S0 Tauri Android hello-world, APK size, Android and WebView versions | **Partly done on a phone (2026-11-28).** Debug APK builds, installs over USB and boots with the tab bar and an empty Today screen (owner confirmed by eye). Release APK size not measured (the debug APK is 129 MB, which is not the release size). | Phone: Redmi 23090RA98I, Android 15 (API 35), arm64-v8a, WebView 157.0.8103.50, WhatsApp installed. Needs "Install via USB" on (Xiaomi). |
+| S1 `rustypipe` on `aarch64-linux-android` | **Run on the phone.** Compiles only with a workaround; search and channel listing work; **stream URLs return HTTP 403**; 0 muxed streams (see below) | local branch `spike-device` (not pushed, GPL code) |
+| S2 play stream in WebView `<video>` | **Not possible yet** | Nothing to play: stream URLs return 403 on desktop and on the phone. |
 | S3 send MP4 to WhatsApp, "My status", Status length limit | **Not run** | Needs a phone with WhatsApp. |
 | S4 embed fallback with `AD_SKIP` | **Not run** | Needed only if S2 is shaky; given the finding below, S2 is already in doubt. |
 
@@ -33,6 +33,16 @@ Run with `cd spikes/s1-rustypipe && cargo run --release -- survey` and `-- fetch
 - try `rustypipe-botguard` (PO tokens) with the iOS client, and re-run `fetch`;
 - run a one-off comparison with yt-dlp on the same machine to separate "library is stale" from "network blocked";
 - run S4 (embed with injected `AD_SKIP`) in the Tauri desktop window, which needs no stream download.
+
+## On-device S1 (Redmi 23090RA98I, Android 15, 2026-11-28)
+
+A local-only branch (`spike-device`) added `rustypipe` to the Tauri app and ran the checks at startup, writing a report file that was read back with `adb run-as`.
+
+- **Build:** `rustypipe` does **not** compile for `aarch64-linux-android` out of the box: `rquickjs-sys` has no prebuilt Android bindings. It builds with `rquickjs-sys = { version = "0.9", features = ["bindgen"] }`, `LIBCLANG_PATH` pointing at Xcode's libclang, and `BINDGEN_EXTRA_CLANG_ARGS_aarch64_linux_android="--sysroot=<NDK>/toolchains/llvm/prebuilt/darwin-x86_64/sysroot --target=aarch64-linux-android24"`. TLS: `rustls-tls-webpki-roots` (no OpenSSL). CI will need the same settings.
+- **(a) search** "hanuman chalisa": works, 19 items. **(b) channel_videos:** works, 30 items.
+- **(c) streams:** `Desktop` and `Android` clients fail with deobfuscation errors; `Ios` returns 15 to 22 video-only and 5 audio streams, **0 muxed**. Fetching the first 1 MB of a stream (with and without the iOS user agent, `Range` header) returned **HTTP 403 Forbidden** for all 3 videos tried.
+
+So the desktop result reproduces on the phone: the library can browse YouTube but cannot yet deliver playable media bytes. The phone and the Mac may share the same public IP (same home network), so an IP block is not ruled out.
 
 ## What this means for the playback strategy
 
