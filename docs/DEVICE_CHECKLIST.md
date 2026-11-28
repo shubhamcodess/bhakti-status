@@ -1,33 +1,33 @@
 # Device checklist
 
-Manual checks on a real Android phone. Fill in the phone model, Android version and WebView version first. A box is ticked only by someone who did the check on a device.
+Manual checks on a real Android phone. A box is ticked only by someone who did the check on a device.
 
 | | |
 |---|---|
-| Phone model | _not recorded_ |
-| Android version | _not recorded_ |
-| WebView version | _not recorded_ |
-| WhatsApp version | _not recorded_ |
-| Build | _debug / release, version_ |
+| Phone model | Redmi 23090RA98I |
+| Android version | 15 (API 35), arm64-v8a |
+| WebView version | 157.0.8103.50 |
+| Build | release, 0.1.0, signed with the local release key |
 
-## Issue 1: spikes and foundation
+## MVP
 
-- [ ] S0: release APK installs and starts (record APK size: ___ MB)
-- [ ] S1: search, channel list and stream resolution work from a Tauri command on the device
-- [ ] S2: 5 devotional videos play in the WebView `<video>` with sound and no ads (one from a big label channel)
-- [ ] S3: a downloaded MP4 is sent to WhatsApp and appears as "My status"; it posts. Status length limit seen: ___ s
-- [ ] S4 (only if S2 is shaky): embed fallback plays with no visible ad
-- [ ] App boots with the tab bar and an empty Today screen
-- [ ] Tab switching works; back from another tab returns to Today; back from Today exits
+- [x] Debug build installs, boots and shows the app (done 2026-11-28)
+- [x] YouTube Short shared via Share, then Bhakti Status: downloaded, joined and handed to WhatsApp in 6.9 s (done 2026-11-28, debug spike build)
+- [ ] Release APK installs and starts without a crash (launched, no crash in the log; owner to confirm what is on screen)
+- [ ] Home shows the god of the day, upcoming festivals, god tiles and type chips
+- [ ] Tapping a god shows real short videos (not blank, not an error)
+- [ ] Tapping a video shows the glass sheet with the three steps, then WhatsApp opens with the video
+- [ ] In WhatsApp, "My status" is offered and the video posts (record WhatsApp's Status length limit: ___ s)
+- [ ] YouTube app, then Share, then Bhakti Status works from a cold start (app not running)
+- [ ] YouTube app, then Share, then Bhakti Status works while the app is already open
+- [ ] A video longer than 3 minutes shows the "too long" message
+- [ ] No internet shows a plain error and Try again works
+- [ ] WhatsApp not installed: the system share chooser appears, no crash
+- [ ] Back button: closes the sheet, then returns from Results to Home, then leaves the app
 - [ ] Hindi shows when the phone language is Hindi
-- [ ] Text is readable at 200% system font size; nothing is cut off under the status bar or gesture bar
+- [ ] Text is readable at 200% system font size
+- [ ] Screen locked during a download: note what happens (the first spike failed with a DNS error)
 
-## Later issues (placeholders)
+## Later issues
 
-- [ ] Playback x10, no ads, one audio at a time
-- [ ] Share to Status in two taps after download; share to chat; share link
-- [ ] WhatsApp not installed: chooser appears, no crash
-- [ ] Offline saved videos
-- [ ] Back button closes sheets first
-- [ ] Notification at the chosen time
-- [ ] Low battery and data saver
+- [ ] Reels playback, offline saved videos, morning notification, data saver
