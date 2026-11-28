@@ -4,7 +4,7 @@
     "Cross-check: https://www.timeanddate.com/holidays/india/2026 (independent publisher) and https://freepanchang.org/festivals/2026/ (says it follows Drik, so only a partial cross-check)"
   ],
   "_notes": [
-    "Drik page text was truncated in October 2026; dates from Durga Ashtami onward were read from a summary of the rest of the page and agree with freepanchang.org and, where listed, timeanddate.com. OWNER: re-check Maha Navami (19 Oct, same day as Ashtami on freepanchang.org) on Drik's Navratri page.",
+    "Drik page text was truncated in October 2026; dates from Durga Ashtami onward were read from a summary of the rest of the page and agree with freepanchang.org and, where listed, timeanddate.com. Maha Navami is 19 Oct per freepanchang.org (same day as Ashtami); not confirmed on Drik itself (its summary was inconsistent). OWNER: re-check on Drik's Navratri page.",
     "Govardhan Puja: Drik and freepanchang.org say 10 Nov; timeanddate.com says 9 Nov. 10 Nov kept (Pratipada at sunrise).",
     "Ram Navami: Smarta 26 Mar (used), ISKCON 27 Mar. Dev Uthani Ekadashi: Smarta 20 Nov (used), Vaishnava 21 Nov.",
     "Festivals timeanddate.com does not list rest on Drik plus freepanchang.org only: Chaitra Navratri, Hanuman Jayanti, Akshaya Tritiya, Nag Panchami, Anant Chaturdashi, Dhanteras, Dev Uthani Ekadashi, Tulsi Vivah, Kartik Purnima, Gita Jayanti."
@@ -303,8 +303,24 @@
       "date": "2026-10-19",
       "endDate": null,
       "name": {
-        "en": "Durga Ashtami / Maha Navami",
+        "en": "Durga Ashtami",
         "hi": "दुर्गा अष्टमी"
+      },
+      "categoryIds": [
+        "durga"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "maha-navami-2026",
+      "date": "2026-10-19",
+      "endDate": null,
+      "name": {
+        "en": "Maha Navami",
+        "hi": "महानवमी"
       },
       "categoryIds": [
         "durga"
