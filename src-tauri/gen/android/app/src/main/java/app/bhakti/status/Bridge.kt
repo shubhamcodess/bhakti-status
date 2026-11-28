@@ -52,6 +52,8 @@ class Bridge(private val activity: MainActivity, private val web: WebView) {
 
   /** Opens WhatsApp's share screen for a prepared clip. Returns "whatsapp", "business", "chooser" or "error". */
   @JavascriptInterface fun share(videoId: String): String {
+    // videoId comes from JS: allow only a YouTube-style id, so it can never point outside shares/.
+    if (!VIDEO_ID.matches(videoId)) return "error"
     val file = File(Clips.sharesDir(activity), "$videoId.mp4")
     if (!file.exists()) return "error"
     val uri = FileProvider.getUriForFile(activity, "${activity.packageName}.fileprovider", file)
@@ -66,6 +68,8 @@ class Bridge(private val activity: MainActivity, private val web: WebView) {
 
   /** A link shared into the app before the UI was ready (cold start from YouTube's Share menu). */
   @JavascriptInterface fun takePending(): String { val u = pendingUrl ?: ""; pendingUrl = null; return u }
+
+  private companion object { val VIDEO_ID = Regex("^[A-Za-z0-9_-]{1,64}$") }
 
   fun incoming(url: String) {
     pendingUrl = url
