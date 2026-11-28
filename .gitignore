@@ -18,5 +18,14 @@ coverage/
 test-results/
 playwright-report/
 spikes/**/target/
-spikes/**/rustypipe_cache.json
-spikes/**/rustypipe_reports/
+
+# Secrets and local build workspace (keystore, passwords, logs). Never commit these.
+.android-workspace/
+*PASSWORDS*
+*.p12
+*.pem
+keystore*.properties
+
+# Debug dumps from YouTube extractors can contain YouTube's page and player code
+**/rustypipe_reports/
+**/rustypipe_cache.json
