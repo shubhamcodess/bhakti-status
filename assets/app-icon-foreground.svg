@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="78%">
+      <stop offset="0" stop-color="#7a1a14"/>
+      <stop offset="0.55" stop-color="#47100d"/>
+      <stop offset="1" stop-color="#220706"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffb02e" stop-opacity="0.85"/>
+      <stop offset="0.6" stop-color="#f59f00" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#f59f00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe27a"/>
+      <stop offset="0.55" stop-color="#ffc233"/>
+      <stop offset="1" stop-color="#d98a00"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4b73a"/>
+      <stop offset="1" stop-color="#b86f00"/>
+    </linearGradient>
+    <radialGradient id="door" cx="50%" cy="70%" r="70%">
+      <stop offset="0" stop-color="#ffd978"/>
+      <stop offset="0.5" stop-color="#ff9d1a"/>
+      <stop offset="1" stop-color="#7a1a14"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(512 520) scale(0.62) translate(-512 -512)">
+
+  <circle cx="512" cy="470" r="430" fill="url(#halo)"/>
+
+  <!-- ground and steps -->
+  <rect x="150" y="838" width="724" height="42" rx="10" fill="url(#goldDark)"/>
+  <rect x="200" y="796" width="624" height="44" rx="10" fill="url(#gold)"/>
+
+  <!-- side shrines -->
+  <g stroke="#8a5300" stroke-width="5" stroke-linejoin="round">
+    <g>
+      <rect x="236" y="640" width="118" height="158" fill="url(#gold)"/>
+      <polygon points="226,640 364,640 344,588 246,588" fill="url(#goldDark)"/>
+      <polygon points="246,588 344,588 326,540 264,540" fill="url(#gold)"/>
+      <polygon points="264,540 326,540 312,500 278,500" fill="url(#goldDark)"/>
+      <ellipse cx="295" cy="492" rx="14" ry="20" fill="#ffd34d"/>
+      <path d="M262 798 V716 a33 33 0 0 1 66 0 V798 Z" fill="url(#door)" stroke="none"/>
+    </g>
+    <g>
+      <rect x="670" y="640" width="118" height="158" fill="url(#gold)"/>
+      <polygon points="660,640 798,640 778,588 680,588" fill="url(#goldDark)"/>
+      <polygon points="680,588 778,588 760,540 698,540" fill="url(#gold)"/>
+      <polygon points="698,540 760,540 746,500 712,500" fill="url(#goldDark)"/>
+      <ellipse cx="729" cy="492" rx="14" ry="20" fill="#ffd34d"/>
+      <path d="M696 798 V716 a33 33 0 0 1 66 0 V798 Z" fill="url(#door)" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- main temple -->
+  <g stroke="#8a5300" stroke-width="6" stroke-linejoin="round">
+    <rect x="352" y="566" width="320" height="232" fill="url(#gold)"/>
+    <polygon points="334,566 690,566 650,484 374,484" fill="url(#goldDark)"/>
+    <polygon points="374,484 650,484 610,410 414,410" fill="url(#gold)"/>
+    <polygon points="414,410 610,410 574,342 450,342" fill="url(#goldDark)"/>
+    <polygon points="450,342 574,342 546,284 478,284" fill="url(#gold)"/>
+    <ellipse cx="512" cy="276" rx="42" ry="16" fill="url(#goldDark)"/>
+    <ellipse cx="512" cy="240" rx="20" ry="30" fill="#ffd34d"/>
+  </g>
+  <!-- flag -->
+  <line x1="512" y1="212" x2="512" y2="128" stroke="#ffd34d" stroke-width="8" stroke-linecap="round"/>
+  <polygon points="516,132 600,158 516,184" fill="#ff7a00"/>
+
+  <!-- doorway with a glowing diya light -->
+  <path d="M440 798 V690 a72 72 0 0 1 144 0 V798 Z" fill="url(#door)" stroke="#8a5300" stroke-width="6"/>
+  <ellipse cx="512" cy="782" rx="26" ry="9" fill="#fff3c4" opacity="0.9"/>
+  <path d="M512 726 q18 22 0 44 q-18 -22 0 -44 Z" fill="#fff3c4"/>
+
+  <!-- tier ornaments -->
+  <g fill="#8a5300" opacity="0.55">
+    <rect x="372" y="520" width="280" height="8" rx="4"/>
+    <rect x="410" y="448" width="204" height="8" rx="4"/>
+    <rect x="448" y="378" width="128" height="8" rx="4"/>
+  </g>
+</g>
+</svg>
