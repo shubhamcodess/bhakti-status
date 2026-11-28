@@ -61,11 +61,21 @@ jobs:
           node -e "const f='src-tauri/tauri.conf.json',fs=require('fs'),j=JSON.parse(fs.readFileSync(f));j.version=process.argv[1];fs.writeFileSync(f,JSON.stringify(j,null,2)+'\n')" "$V"
           echo "Building version $V"
 
+      - name: Cache Android SDK and NDK
+        id: sdkcache
+        uses: actions/cache@v4
+        with:
+          path: |
+            /usr/local/lib/android/sdk/ndk/27.2.12479018
+            /usr/local/lib/android/sdk/platform-tools
+          key: android-sdk-ndk-27.2.12479018-v1
+
       - name: Android SDK and NDK
         run: |
+          echo "NDK_HOME=$ANDROID_HOME/ndk/27.2.12479018" >> "$GITHUB_ENV"
+          if [ "${{ steps.sdkcache.outputs.cache-hit }}" = "true" ]; then echo "SDK/NDK from cache"; exit 0; fi
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "ndk;27.2.12479018"
-          echo "NDK_HOME=$ANDROID_HOME/ndk/27.2.12479018" >> "$GITHUB_ENV"
 
       - name: Signing key (optional)
         env:
