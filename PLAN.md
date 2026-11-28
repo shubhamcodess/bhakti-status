@@ -169,10 +169,12 @@ god-status-app/
     "focusGenre": "Hanuman devotional",
     "positiveKeywords": "hanuman, bajrang, maruti, chalisa, sundarkand, हनुमान, बजरंग",
     "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song",
-    "threshold": 40
+    "threshold": 50
   }
 }
 ```
+
+Names that double as common words or personal names (ram, uma, hari, shyam, sai, mata, krishna, puri ...) go in an optional `filter.ambiguousKeywords` list. They count only together with a devotional signal. With no category (global search) the engine uses every deity's keywords and a threshold of 65, so a signal alone is not enough.
 
 Seed deities: Ganesh, Shiva, Parvati, Durga, Kali, Lakshmi, Saraswati, Vishnu, Krishna, Radha-Krishna, Ram, Hanuman, Sai Baba, Shani Dev, Surya Dev, Khatu Shyam, Santoshi Mata, Vaishno Devi, Jagannath, Vitthal, Murugan, Ayyappa, Balaji.
 
@@ -231,6 +233,8 @@ Strategy order, chosen in Phase 0:
 1. **Primary: direct streams.** `rustypipe` resolves a videoId to a muxed MP4 (itag 18, 360p, audio and video together) or separate adaptive streams. The UI plays it in a plain HTML5 `<video>`. **No YouTube player and no ads exist at all.** The muxed MP4 is also the file that gets shared to WhatsApp. If only adaptive streams exist, play video-only plus audio-only, kept in sync, or choose a different video. Keep it simple: prefer videos with a muxed stream for reels and Status.
 2. **Fallback: embed + blocking.** A dedicated WebView loads `https://www.youtube.com/embed/{id}?autoplay=1&playsinline=1`. The Kotlin plugin calls `WebViewCompat.addDocumentStartJavaScript` for `https://*.youtube.com` (which covers iframes) to inject a JSON prune for `adPlacements`, `playerAds` and `adSlots` plus the ported `AD_SKIP` script. It also blocks ad hosts and paths (`doubleclick.net`, `googleads`, `/pagead/`, `/api/stats/ads`, `/ptracking`) through adblock-rust. Do not replace Tauri's own `WebViewClient`; wrap and delegate to it.
 3. If a video fails on both, skip it silently in reels and mark it bad in the cache for 24 h.
+
+> **Phase 0 note (desktop only, not yet on a phone):** a `rustypipe` 0.11.4 survey returned **0 muxed streams in 10 of 10** devotional results (video-only + audio-only only). If that holds on the device, strategy 1 needs an adaptive pair (and an on-device mux for sharing). See `spikes/RESULTS.md`. A later desktop run found worse: only rustypipe's iOS client works, and its stream URLs returned HTTP 403, so even the adaptive-pair path is unproven until PO tokens or the embed fallback are tried.
 
 Stream URLs expire (about 6 h). Cache them for 1 h at most and re-resolve on a playback error.
 

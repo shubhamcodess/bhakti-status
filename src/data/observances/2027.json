@@ -1,0 +1,1238 @@
+{
+  "_source": [
+    "Drik Panchang, New Delhi: same drikpanchang.com/vrats pages as the 2026 file, with ?year=2027 (fetched 2026-11-28)",
+    "Cross-check: https://www.freepanchang.org/festivals/2027/ for Ekadashi, Purnima, Amavasya (no disagreements). Pradosh, Sankashti and Masik Shivaratri are Drik only."
+  ],
+  "_notes": [
+    "Dates are New Delhi civil dates from Drik's vrat day (Sankashti uses moonrise, so other cities can differ by a day). Where Drik lists a Vaishnava/Gauna alternate Ekadashi the Smarta date is used.",
+    "2027 Mokshada (09 Dec) and Saphala (23 Dec) Ekadashi came from a summary of a truncated Drik page; freepanchang.org shows the same dates."
+  ],
+  "_checked": "2026-11-28",
+  "observances": [
+    {
+      "id": "ekadashi-2027-01-03",
+      "type": "ekadashi",
+      "date": "2027-01-03",
+      "name": {
+        "en": "Saphala Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-01-05",
+      "type": "masik-shivaratri",
+      "date": "2027-01-05",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "pradosh-2027-01-05",
+      "type": "pradosh",
+      "date": "2027-01-05",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-01-07",
+      "type": "amavasya",
+      "date": "2027-01-07",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-01-18",
+      "type": "ekadashi",
+      "date": "2027-01-18",
+      "name": {
+        "en": "Pausha-Putrada Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-01-20",
+      "type": "pradosh",
+      "date": "2027-01-20",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-01-22",
+      "type": "purnima",
+      "date": "2027-01-22",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-01-25",
+      "type": "sankashti",
+      "date": "2027-01-25",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-02-02",
+      "type": "ekadashi",
+      "date": "2027-02-02",
+      "name": {
+        "en": "Shattila Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-02-03",
+      "type": "pradosh",
+      "date": "2027-02-03",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-02-04",
+      "type": "masik-shivaratri",
+      "date": "2027-02-04",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-02-06",
+      "type": "amavasya",
+      "date": "2027-02-06",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-02-17",
+      "type": "ekadashi",
+      "date": "2027-02-17",
+      "name": {
+        "en": "Jaya Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-02-18",
+      "type": "pradosh",
+      "date": "2027-02-18",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-02-20",
+      "type": "purnima",
+      "date": "2027-02-20",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-02-24",
+      "type": "sankashti",
+      "date": "2027-02-24",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-03-04",
+      "type": "ekadashi",
+      "date": "2027-03-04",
+      "name": {
+        "en": "Vijaya Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-03-05",
+      "type": "pradosh",
+      "date": "2027-03-05",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-03-06",
+      "type": "masik-shivaratri",
+      "date": "2027-03-06",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-03-07",
+      "type": "amavasya",
+      "date": "2027-03-07",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-03-18",
+      "type": "ekadashi",
+      "date": "2027-03-18",
+      "name": {
+        "en": "Amalaki Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-03-20",
+      "type": "pradosh",
+      "date": "2027-03-20",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-03-22",
+      "type": "purnima",
+      "date": "2027-03-22",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-03-25",
+      "type": "sankashti",
+      "date": "2027-03-25",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-04-02",
+      "type": "ekadashi",
+      "date": "2027-04-02",
+      "name": {
+        "en": "Papamochani Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-04-04",
+      "type": "pradosh",
+      "date": "2027-04-04",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-04-05",
+      "type": "masik-shivaratri",
+      "date": "2027-04-05",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-04-06",
+      "type": "amavasya",
+      "date": "2027-04-06",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-04-17",
+      "type": "ekadashi",
+      "date": "2027-04-17",
+      "name": {
+        "en": "Kamada Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-04-18",
+      "type": "pradosh",
+      "date": "2027-04-18",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-04-20",
+      "type": "purnima",
+      "date": "2027-04-20",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-04-24",
+      "type": "sankashti",
+      "date": "2027-04-24",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-05-02",
+      "type": "ekadashi",
+      "date": "2027-05-02",
+      "name": {
+        "en": "Varuthini Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-05-03",
+      "type": "pradosh",
+      "date": "2027-05-03",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-05-04",
+      "type": "masik-shivaratri",
+      "date": "2027-05-04",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-05-06",
+      "type": "amavasya",
+      "date": "2027-05-06",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-05-16",
+      "type": "ekadashi",
+      "date": "2027-05-16",
+      "name": {
+        "en": "Mohini Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-05-17",
+      "type": "pradosh",
+      "date": "2027-05-17",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-05-20",
+      "type": "purnima",
+      "date": "2027-05-20",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-05-23",
+      "type": "sankashti",
+      "date": "2027-05-23",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-06-01",
+      "type": "ekadashi",
+      "date": "2027-06-01",
+      "name": {
+        "en": "Apara Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-06-02",
+      "type": "pradosh",
+      "date": "2027-06-02",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-06-03",
+      "type": "masik-shivaratri",
+      "date": "2027-06-03",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-06-04",
+      "type": "amavasya",
+      "date": "2027-06-04",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-06-14",
+      "type": "ekadashi",
+      "date": "2027-06-14",
+      "name": {
+        "en": "Nirjala Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-06-16",
+      "type": "pradosh",
+      "date": "2027-06-16",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-06-18",
+      "type": "purnima",
+      "date": "2027-06-18",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-06-22",
+      "type": "sankashti",
+      "date": "2027-06-22",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-06-30",
+      "type": "ekadashi",
+      "date": "2027-06-30",
+      "name": {
+        "en": "Yogini Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-07-01",
+      "type": "pradosh",
+      "date": "2027-07-01",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-07-02",
+      "type": "masik-shivaratri",
+      "date": "2027-07-02",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-07-03",
+      "type": "amavasya",
+      "date": "2027-07-03",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-07-14",
+      "type": "ekadashi",
+      "date": "2027-07-14",
+      "name": {
+        "en": "Devshayani Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-07-15",
+      "type": "pradosh",
+      "date": "2027-07-15",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-07-18",
+      "type": "purnima",
+      "date": "2027-07-18",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-07-22",
+      "type": "sankashti",
+      "date": "2027-07-22",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-07-29",
+      "type": "ekadashi",
+      "date": "2027-07-29",
+      "name": {
+        "en": "Kamika Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-07-31",
+      "type": "masik-shivaratri",
+      "date": "2027-07-31",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "pradosh-2027-07-31",
+      "type": "pradosh",
+      "date": "2027-07-31",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-08-02",
+      "type": "amavasya",
+      "date": "2027-08-02",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-08-12",
+      "type": "ekadashi",
+      "date": "2027-08-12",
+      "name": {
+        "en": "Shravana-Putrada Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-08-14",
+      "type": "pradosh",
+      "date": "2027-08-14",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-08-17",
+      "type": "purnima",
+      "date": "2027-08-17",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-08-20",
+      "type": "sankashti",
+      "date": "2027-08-20",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-08-28",
+      "type": "ekadashi",
+      "date": "2027-08-28",
+      "name": {
+        "en": "Aja Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-08-29",
+      "type": "pradosh",
+      "date": "2027-08-29",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-08-30",
+      "type": "masik-shivaratri",
+      "date": "2027-08-30",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-08-31",
+      "type": "amavasya",
+      "date": "2027-08-31",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-09-11",
+      "type": "ekadashi",
+      "date": "2027-09-11",
+      "name": {
+        "en": "Parsva Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-09-13",
+      "type": "pradosh",
+      "date": "2027-09-13",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-09-15",
+      "type": "purnima",
+      "date": "2027-09-15",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-09-19",
+      "type": "sankashti",
+      "date": "2027-09-19",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-09-26",
+      "type": "ekadashi",
+      "date": "2027-09-26",
+      "name": {
+        "en": "Indira Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-09-27",
+      "type": "pradosh",
+      "date": "2027-09-27",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-09-28",
+      "type": "masik-shivaratri",
+      "date": "2027-09-28",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-09-29",
+      "type": "amavasya",
+      "date": "2027-09-29",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-10-11",
+      "type": "ekadashi",
+      "date": "2027-10-11",
+      "name": {
+        "en": "Papankusha Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-10-12",
+      "type": "pradosh",
+      "date": "2027-10-12",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-10-15",
+      "type": "purnima",
+      "date": "2027-10-15",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-10-18",
+      "type": "sankashti",
+      "date": "2027-10-18",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-10-25",
+      "type": "ekadashi",
+      "date": "2027-10-25",
+      "name": {
+        "en": "Rama Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-10-27",
+      "type": "masik-shivaratri",
+      "date": "2027-10-27",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "pradosh-2027-10-27",
+      "type": "pradosh",
+      "date": "2027-10-27",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-10-29",
+      "type": "amavasya",
+      "date": "2027-10-29",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-11-10",
+      "type": "ekadashi",
+      "date": "2027-11-10",
+      "name": {
+        "en": "Devutthana Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-11-11",
+      "type": "pradosh",
+      "date": "2027-11-11",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-11-14",
+      "type": "purnima",
+      "date": "2027-11-14",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-11-17",
+      "type": "sankashti",
+      "date": "2027-11-17",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-11-24",
+      "type": "ekadashi",
+      "date": "2027-11-24",
+      "name": {
+        "en": "Utpanna Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-11-25",
+      "type": "pradosh",
+      "date": "2027-11-25",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-11-26",
+      "type": "masik-shivaratri",
+      "date": "2027-11-26",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-11-27",
+      "type": "amavasya",
+      "date": "2027-11-27",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-12-09",
+      "type": "ekadashi",
+      "date": "2027-12-09",
+      "name": {
+        "en": "Mokshada Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2027-12-11",
+      "type": "pradosh",
+      "date": "2027-12-11",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2027-12-13",
+      "type": "purnima",
+      "date": "2027-12-13",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2027-12-16",
+      "type": "sankashti",
+      "date": "2027-12-16",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2027-12-23",
+      "type": "ekadashi",
+      "date": "2027-12-23",
+      "name": {
+        "en": "Saphala Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2027-12-25",
+      "type": "masik-shivaratri",
+      "date": "2027-12-25",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "pradosh-2027-12-25",
+      "type": "pradosh",
+      "date": "2027-12-25",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2027-12-27",
+      "type": "amavasya",
+      "date": "2027-12-27",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    }
+  ]
+}

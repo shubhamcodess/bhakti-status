@@ -1,0 +1,89 @@
+/* Design tokens + glass utilities. See docs/DESIGN.md. Dark glass on a warm maroon backdrop. */
+:root {
+  /* palette: saffron + gold on deep maroon */
+  --saffron: #ff9f1c;
+  --saffron-deep: #e8590c;
+  --gold: #ffd43b;
+  --maroon: #2a0a09;
+  --maroon-2: #47100d;
+  --cream: #fff6e0;
+  --green: #25d366; /* WhatsApp */
+  --green-ink: #06301a;
+  --danger: #ff8a80;
+
+  --bg: var(--maroon);
+  --text: var(--cream);
+  --text-dim: rgba(255, 246, 224, 0.72);
+  --accent: var(--saffron);
+  --focus: var(--gold);
+
+  /* glass */
+  --glass: rgba(255, 255, 255, 0.09);
+  --glass-strong: rgba(255, 255, 255, 0.16);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --blur: blur(20px) saturate(150%);
+
+  /* spacing (4 px grid), radii */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px;
+  --r-1: 12px; --r-2: 18px; --r-3: 26px; --r-pill: 999px;
+
+  /* type: base 17px, 20px in large-text mode */
+  --fs-base: 17px;
+  --fs-sm: 0.85rem; --fs-md: 1rem; --fs-lg: 1.2rem; --fs-xl: 1.6rem; --fs-hero: 1.9rem;
+  --tap: 48px;
+
+  --font: system-ui, -apple-system, 'Noto Sans Devanagari', 'Noto Sans', Roboto, 'Segoe UI', sans-serif;
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-l: env(safe-area-inset-left, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+}
+:root[data-text='large'] { --fs-base: 20px; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: var(--fs-base); -webkit-text-size-adjust: 100%; color-scheme: dark; }
+body {
+  margin: 0; min-height: 100dvh;
+  background: var(--bg); color: var(--text);
+  font-family: var(--font); line-height: 1.45;
+  overscroll-behavior: none; -webkit-tap-highlight-color: transparent;
+}
+/* warm glowing backdrop that the glass blurs */
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: -1;
+  background:
+    radial-gradient(60vmax 60vmax at 85% -10%, rgba(255, 159, 28, 0.55), transparent 60%),
+    radial-gradient(50vmax 50vmax at -10% 35%, rgba(232, 89, 12, 0.4), transparent 60%),
+    radial-gradient(60vmax 60vmax at 110% 95%, rgba(255, 212, 59, 0.28), transparent 60%),
+    linear-gradient(180deg, #3a0f0c 0%, #2a0a09 55%, #1b0606 100%);
+}
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.glass {
+  background: var(--glass);
+  -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  min-height: var(--tap); padding: 0 var(--s-5); border-radius: var(--r-pill);
+  border: 1px solid var(--glass-border); background: var(--glass-strong);
+  -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
+  font-weight: 650; text-align: center;
+  transition: transform 0.12s ease, background 0.2s ease;
+}
+.btn:active { transform: scale(0.97); }
+.btn.primary { background: linear-gradient(135deg, var(--gold), var(--saffron)); color: #3a1500; border-color: rgba(255, 255, 255, 0.5); box-shadow: 0 6px 20px rgba(255, 159, 28, 0.35); }
+.btn.whatsapp { background: linear-gradient(135deg, #3be87f, var(--green)); color: var(--green-ink); border-color: rgba(255, 255, 255, 0.45); box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+/* browsers without backdrop-filter: a more opaque panel keeps text readable */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass, .btn { background: rgba(70, 20, 16, 0.92); }
+}
