@@ -44,6 +44,15 @@ A local-only branch (`spike-device`) added `rustypipe` to the Tauri app and ran 
 
 So the desktop result reproduces on the phone: the library can browse YouTube but cannot yet deliver playable media bytes. The phone and the Mac may share the same public IP (same home network), so an IP block is not ruled out.
 
+## Ground truth: yt-dlp downloads fine from the same Mac (2026-11-28)
+
+`yt-dlp` 2026.11.23 (standalone macOS binary, kept in the git-ignored `.android-workspace/`) on the same machine and network:
+
+- Listed all formats for the same video (`AETFvQonfV8`) and downloaded a 20 s clip (video itag 134, H.264 360p, plus audio itag 140, AAC), which `ffmpeg` joined into one MP4 (`h264 640x360` + `aac`, 1.6 MB, 7 s).
+- **There is no muxed format** (no itag 18): only video-only and audio-only formats. So the "0 muxed" finding is YouTube's current behaviour, not a rustypipe bug. Playback and sharing need an adaptive pair joined into one MP4.
+
+So the 403s are **not** a network or IP block. They come from the `rustypipe` 0.11.4 client (stale player-script handling and/or missing PO tokens). Stream delivery is possible today; the open question is which extractor we can run inside the app: rustypipe with PO tokens, NewPipeExtractor in the Kotlin plugin, or another approach.
+
 ## What this means for the playback strategy
 
 Not decided. Candidates, in the order I would test them on the phone:
