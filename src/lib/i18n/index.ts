@@ -20,6 +20,8 @@ export function setLang(l: Lang): void { current = l; listeners.forEach((f) => f
 export function onLangChange(f: () => void): () => void { listeners.add(f); return () => listeners.delete(f); }
 
 /** Look up a string; falls back to English, then to the key itself. */
-export function t(key: Key | (string & {}), lang: Lang = current): string {
-  return dicts[lang][key] ?? dicts.en[key] ?? key;
+export function t(key: Key | (string & {}), lang: Lang = current, vars?: Record<string, string | number>): string {
+  let s = dicts[lang][key] ?? dicts.en[key] ?? key;
+  if (vars) for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
+  return s;
 }

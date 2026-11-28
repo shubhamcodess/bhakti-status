@@ -66,3 +66,13 @@ export function today(now: Date = new Date(), data: CalendarData = bundled): Tod
   const observances = data.observances.filter((o) => o.date === iso);
   return { date: iso, weekday, festivalsToday, upcoming, observances };
 }
+
+/** The next `n` festivals after today (any distance away), soonest first, with a day count. */
+export function nextFestivals(n: number, now: Date = new Date(), data: CalendarData = bundled): { festival: Festival; daysAway: number }[] {
+  const today0 = dayNumber(isoDate(now));
+  return data.festivals
+    .map((festival) => ({ festival, daysAway: dayNumber(festival.date) - today0 }))
+    .filter((u) => u.daysAway > 0)
+    .sort((a, b) => a.daysAway - b.daysAway)
+    .slice(0, n);
+}

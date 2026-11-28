@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { today, bundled, isoDate } from './today';
+import { today, bundled, isoDate, nextFestivals } from './today';
 import categories from '../../data/categories.json';
 
 const at = (y: number, m: number, d: number) => new Date(y, m - 1, d, 9, 0, 0);
@@ -37,6 +37,18 @@ describe('today()', () => {
   });
   it('isoDate is timezone independent', () => {
     expect(isoDate(new Date(2026, 0, 1, 23, 59))).toBe('2026-01-01');
+  });
+});
+
+describe('nextFestivals', () => {
+  it('finds the next festivals even when none is inside its lead window', () => {
+    const n = nextFestivals(3, at(2026, 11, 28));
+    expect(n.length).toBe(3);
+    expect(n.map((u) => u.festival.id)).toEqual(['gita-jayanti-2026', 'makar-sankranti-2027', 'vasant-panchami-2027']);
+    expect(n[0].daysAway).toBe(22);
+  });
+  it('excludes today', () => {
+    expect(nextFestivals(5, at(2026, 11, 8)).every((u) => u.daysAway > 0)).toBe(true);
   });
 });
 

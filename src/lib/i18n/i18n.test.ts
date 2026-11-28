@@ -17,8 +17,10 @@ describe('i18n', () => {
     expect(detectLang([])).toBe('en');
   });
   it('t() translates and falls back to the key', () => {
-    expect(t('tab.today', 'hi')).toBe('आज');
-    expect(t('tab.today', 'en')).toBe('Today');
+    expect(t('home.today', 'hi')).toBe('आज');
+    expect(t('home.today', 'en')).toBe('Today');
+    expect(t('home.inDays', 'en', { n: 4 })).toBe('in 4 days');
+    expect(t('home.greeting', 'hi', { name: 'हनुमान जी' })).toBe('जय हनुमान जी!');
     expect(t('no.such.key', 'hi')).toBe('no.such.key');
   });
 });

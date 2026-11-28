@@ -1,15 +1,21 @@
 import { describe, expect, it } from 'vitest';
-// the .svelte.ts rune file is compiled by Vite; parseHash itself is plain.
-import { parseHash } from './router.svelte';
+import { parseHash, toHash } from './router.svelte';
 
-describe('parseHash', () => {
-  it('maps tab hashes', () => {
-    expect(parseHash('#/reels')).toBe('reels');
-    expect(parseHash('#/search?q=ram')).toBe('search');
-    expect(parseHash('#/saved')).toBe('saved');
+describe('router', () => {
+  it('parses results with a category', () => {
+    expect(parseHash('#/results?q=hanuman%20status&cat=hanuman')).toEqual({ name: 'results', q: 'hanuman status', cat: 'hanuman' });
   });
-  it('falls back to today', () => {
-    expect(parseHash('')).toBe('today');
-    expect(parseHash('#/nope')).toBe('today');
+  it('parses a typed search without a category', () => {
+    expect(parseHash('#/results?q=%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%A8')).toEqual({ name: 'results', q: 'हनुमान', cat: undefined });
+  });
+  it('falls back to home', () => {
+    expect(parseHash('')).toEqual({ name: 'home' });
+    expect(parseHash('#/')).toEqual({ name: 'home' });
+    expect(parseHash('#/results')).toEqual({ name: 'home' });
+    expect(parseHash('#/nope')).toEqual({ name: 'home' });
+  });
+  it('round-trips', () => {
+    const r = { name: 'results' as const, q: 'ram & sita', cat: 'ram' };
+    expect(parseHash(toHash(r))).toEqual(r);
   });
 });
