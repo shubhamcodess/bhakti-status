@@ -43,5 +43,19 @@
   "err.no_stream": "This video cannot be saved. Try another one.",
   "err.unsupported": "This link is not a YouTube video.",
   "err.unknown": "Something went wrong. Please try again.",
-  "err.noApp": "This works only in the Bhakti Status app on a phone."
+  "err.noApp": "This works only in the Bhakti Status app on a phone.",
+  "update.available": "New version {v} is ready",
+  "update.size": "About {mb} MB. Your videos and settings stay.",
+  "update.cta": "Update now",
+  "update.downloading": "Downloading… {pct}%",
+  "update.permission": "Allow \"Install unknown apps\" for Bhakti Status on the screen that opened, come back, then tap Update now again.",
+  "update.installing": "Tap Update on the next screen to finish.",
+  "update.retry": "Try again",
+  "update.errNetwork": "No internet. Try again later.",
+  "update.errSignature": "This update can't install over your current app. Uninstall Bhakti Status, then install the new version from the Releases page.",
+  "update.errOther": "The update could not be downloaded. Try again.",
+  "update.version": "Version {v}",
+  "update.checking": "Checking for updates…",
+  "update.latest": "You have the latest version.",
+  "update.check": "Check for updates"
 }

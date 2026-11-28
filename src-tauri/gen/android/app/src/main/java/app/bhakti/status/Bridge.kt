@@ -66,6 +66,33 @@ class Bridge(private val activity: MainActivity, private val web: WebView) {
     return try { activity.startActivity(Intent.createChooser(intent(), null).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); "chooser" } catch (e: Exception) { "error" }
   }
 
+  /** Emits {type: "update", available, current, latest, sizeKb}. */
+  @JavascriptInterface fun checkUpdate(id: String) {
+    searchPool.execute {
+      try {
+        val cur = Updater.currentVersion(activity)
+        val rel = Updater.latest()
+        emit(JSONObject().put("id", id).put("type", "update").put("current", cur).put("latest", rel?.version ?: "")
+          .put("available", rel != null && Updater.isNewer(rel.version, cur)).put("sizeKb", (rel?.size ?: 0L) / 1024))
+      } catch (e: Throwable) { emit(JSONObject().put("id", id).put("type", "error").put("code", errorCode(e)).put("message", e.message ?: "")) }
+    }
+  }
+
+  /** Downloads the latest APK (progress events with pct) and opens the installer. Ready event carries result. */
+  @JavascriptInterface fun installUpdate(id: String) {
+    preparePool.execute {
+      try {
+        val rel = Updater.latest() ?: throw ClipException("unsupported", "no release")
+        val apk = Updater.download(activity, rel) { pct -> emit(JSONObject().put("id", id).put("type", "progress").put("step", "downloading").put("pct", pct)) }
+        activity.runOnUiThread {
+          val result = try { Updater.install(activity, apk) } catch (e: Exception) { "error" }
+          if (result == "error") emit(JSONObject().put("id", id).put("type", "error").put("code", "unknown").put("message", "installer"))
+          else emit(JSONObject().put("id", id).put("type", "ready").put("result", result))
+        }
+      } catch (e: Throwable) { emit(JSONObject().put("id", id).put("type", "error").put("code", errorCode(e)).put("message", e.message ?: "")) }
+    }
+  }
+
   /** A link shared into the app before the UI was ready (cold start from YouTube's Share menu). */
   @JavascriptInterface fun takePending(): String { val u = pendingUrl ?: ""; pendingUrl = null; return u }
 

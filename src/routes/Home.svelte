@@ -4,6 +4,7 @@
   import { go } from '../lib/router.svelte';
   import { t, type Lang } from '../lib/i18n';
   import Logo from '../components/Logo.svelte';
+  import UpdateBanner from '../components/UpdateBanner.svelte';
 
   let { lang }: { lang: Lang } = $props();
   const now = new Date();
@@ -29,6 +30,8 @@
   <Logo />
   <div class="brand"><strong>{t('app.name', lang)}</strong><span>{t('app.tagline', lang)}</span></div>
 </header>
+
+<UpdateBanner {lang} />
 
 <form class="search glass" onsubmit={submit} role="search">
   <input type="search" bind:value={q} placeholder={t('search.placeholder', lang)} aria-label={t('search.label', lang)} enterkeyhint="search" />
@@ -82,6 +85,8 @@
   <strong>{t('tip.title', lang)}</strong>
   <p>{t('tip.steps', lang)}</p>
 </aside>
+
+<UpdateBanner {lang} footer />
 
 <style>
   .bar { display: flex; align-items: center; gap: var(--s-3); margin-bottom: var(--s-4); }

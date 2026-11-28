@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Only the prepared clips (cacheDir/shares) can be handed to other apps. -->
+<!-- Only prepared clips (cache/shares) and a downloaded update (cache/updates) can be handed to other apps. -->
 <paths xmlns:android="http://schemas.android.com/apk/res/android">
   <cache-path name="shares" path="shares/" />
+  <cache-path name="updates" path="updates/" />
 </paths>
