@@ -65,6 +65,22 @@ NewPipeExtractor v0.27.1 (Kotlin/Java, GPL-3.0, via JitPack, OkHttp downloader, 
 
 **Decision input for the owner (not yet taken):** NewPipeExtractor is a working extractor today. Suggested playback/share strategy for issue 2/3: resolve streams in the Kotlin plugin (NewPipeExtractor), prefer an H.264 (`avc1`) video-only stream <= 480p plus AAC (`mp4a.40.2`) audio, play the pair in the WebView with a small MediaSource player (or have the plugin download both), and join them into one MP4 with Android `MediaMuxer` for WhatsApp. Still unproven on the device: S2 (playing the pair in the WebView), the `MediaMuxer` step, S3 (WhatsApp Status) and whether the extractor keeps working as YouTube changes (NewPipe ships fixes quickly, so a dependency bump is the maintenance path). GPL-3 applies to the whole app if distributed (PLAN section 10, question 3).
 
+## S2 and S3 on the phone (Redmi 23090RA98I, Android 15, 2026-11-28)
+
+Reference code: `spikes/newpipe/` (`SpikeClip.kt`, `SpikePlayActivity.kt`, `MainActivity.kt`; local-only, GPL dependency).
+
+- **S2, play in the WebView: PASS.** NewPipeExtractor resolved a 30 s video; the plugin downloaded the 480p H.264 video-only stream (2290 KB) and the AAC audio stream (474 KB) in 1651 ms, joined them with `MediaMuxer` in 275 ms (2.7 MB MP4), and a WebView `<video>` (served through `WebViewAssetLoader`) played it: 854x480, no errors, 115 frames and 69 KB of decoded audio bytes after 5 s. The owner was asked to confirm picture and sound by ear/eye; the decode counters above are the machine evidence. (Playing the pair directly via MediaSource, without joining first, was NOT tested; joining first works and is simpler.)
+- **S3, WhatsApp: PASS up to the Status screen.** The app registered as an Android share target for `text/plain`, so a YouTube Short shared from the YouTube app (Share, then "Bhakti Status") was resolved, downloaded (1356 KB), joined and handed to WhatsApp with `ACTION_SEND` + `FileProvider`. **Total time from tapping our share target to WhatsApp opening: 6.9 s** (resolve + download + mux, on home Wi-Fi). The owner confirmed the video arrived in WhatsApp at the Status stage. **Not recorded:** whether the Status was actually posted, WhatsApp's current Status length limit, and the "WhatsApp not installed" fallback (coded, untested).
+- **Not tested:** S4 (embed fallback) is not needed for now; extractor drift over time; background/foreground-service behaviour when the screen is locked (the first extractor run failed with a DNS error while locked).
+
+## Playback/share strategy, as shown by the spikes (proposal for the owner)
+
+1. Resolve streams with NewPipeExtractor in the Kotlin plugin (not rustypipe).
+2. Browse lists show metadata and thumbnails only; download only the tapped video: H.264 video-only <= 480p + AAC audio, joined with `MediaMuxer`, played from the local file.
+3. Share to WhatsApp (chat or Status) with the same file through `FileProvider`.
+4. Also register the app as a share target so YouTube -> Share -> Bhakti Status works (verified).
+5. Size-capped LRU cache plus 7-day cleanup; favourites kept separately.
+
 ## What this means for the playback strategy
 
 Not decided. Candidates, in the order I would test them on the phone:
