@@ -53,6 +53,18 @@ So the desktop result reproduces on the phone: the library can browse YouTube bu
 
 So the 403s are **not** a network or IP block. They come from the `rustypipe` 0.11.4 client (stale player-script handling and/or missing PO tokens). Stream delivery is possible today; the open question is which extractor we can run inside the app: rustypipe with PO tokens, NewPipeExtractor in the Kotlin plugin, or another approach.
 
+## NewPipeExtractor on the phone (Redmi 23090RA98I, Android 15, 2026-11-28): WORKS
+
+NewPipeExtractor v0.27.1 (Kotlin/Java, GPL-3.0, via JitPack, OkHttp downloader, core-library desugaring) was called from `MainActivity` at startup. Reference code: `spikes/newpipe/`.
+
+- **Search** "hanuman chalisa": OK, 19 items.
+- **Stream info** for 3 videos: OK, each with 12 to 16 video-only streams (up to 2160p; H.264, VP9, AV1) and 5 to 60 audio streams (AAC/HE-AAC `m4a`, Opus), all `PROGRESSIVE_HTTP` direct URLs. **0 muxed**, as with yt-dlp.
+- **Downloading bytes:** for all 3 videos, a `Range` request for the first 1 MB returned **HTTP 206 with 1,048,576 bytes** for both the 480p H.264 video-only stream and the AAC audio stream. This is the check that failed (403) with rustypipe.
+- **Gotcha:** the first run failed with `UnknownHostException` while the phone screen was locked (Android/HyperOS paused the app's network); it worked with the screen on. Downloads and sharing should run in a foreground service or while the app is visible.
+- **No build workarounds** were needed, unlike rustypipe (no bindgen). The cost is the Kotlin side only: JitPack repo, desugaring, OkHttp.
+
+**Decision input for the owner (not yet taken):** NewPipeExtractor is a working extractor today. Suggested playback/share strategy for issue 2/3: resolve streams in the Kotlin plugin (NewPipeExtractor), prefer an H.264 (`avc1`) video-only stream <= 480p plus AAC (`mp4a.40.2`) audio, play the pair in the WebView with a small MediaSource player (or have the plugin download both), and join them into one MP4 with Android `MediaMuxer` for WhatsApp. Still unproven on the device: S2 (playing the pair in the WebView), the `MediaMuxer` step, S3 (WhatsApp Status) and whether the extractor keeps working as YouTube changes (NewPipe ships fixes quickly, so a dependency bump is the maintenance path). GPL-3 applies to the whole app if distributed (PLAN section 10, question 3).
+
 ## What this means for the playback strategy
 
 Not decided. Candidates, in the order I would test them on the phone:
