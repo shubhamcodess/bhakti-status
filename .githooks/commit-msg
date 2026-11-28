@@ -1,0 +1,22 @@
+#!/bin/sh
+# Enforces this repo's commit convention. Enable once per clone:
+#   git config core.hooksPath .githooks
+msg_file="$1"
+subject=$(head -n 1 "$msg_file")
+
+case "$subject" in
+  Merge*|Revert*|fixup!*|squash!*) exit 0 ;;
+esac
+
+if ! printf '%s' "$subject" | grep -Eq '\[(Developer|Reviewer) - Claude_(Opus|Sonnet|Haiku|Fable)_[0-9]+_[0-9]+\]$'; then
+  echo "commit-msg: the subject must end with a role tag, for example:" >&2
+  echo "  feat(reels): snap-scroll player [Developer - Claude_Sonnet_5_5]" >&2
+  echo "  fix(share): handle missing WhatsApp [Reviewer - Claude_Opus_5_5]" >&2
+  exit 1
+fi
+
+if grep -Eiq '^co-authored-by:|generated with \[?claude|noreply@anthropic\.com' "$msg_file"; then
+  echo "commit-msg: AI attribution lines are not allowed (Co-Authored-By, 'Generated with ...')." >&2
+  exit 1
+fi
+exit 0
