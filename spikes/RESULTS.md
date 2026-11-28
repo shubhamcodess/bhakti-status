@@ -1,6 +1,6 @@
 # Phase 0 spike results
 
-**Status: INCOMPLETE. No spike has been run on an Android phone.** The agent that wrote this had no Android SDK, NDK, `adb` or device. Only a desktop (macOS) check of S1 was possible. Nothing below should be read as a pass of S0 to S4.
+**Status: INCOMPLETE. No spike has been run on an Android phone (the APK build is deferred to a CI build once the UI is presentable).** Desktop (macOS) results are below. The agent that wrote this had no Android SDK, NDK, `adb` or device. Only a desktop (macOS) check of S1 was possible. Nothing below should be read as a pass of S0 to S4.
 
 | Spike | Result | Evidence |
 |---|---|---|
@@ -20,6 +20,19 @@ Run with `cd spikes/s1-rustypipe && cargo run --release`.
 - Survey of the first 10 search results: **0 of 10** had a muxed (audio + video) stream. This matters because PLAN.md section 5.2 assumes a muxed itag 18 MP4 for both in-app playback and the file shared to WhatsApp.
 
 This is one client, one machine, one day. It may differ on the phone or with a different rustypipe client configuration, so the first job of the on-device S1/S2 run is to re-measure this.
+
+## Desktop follow-up (macOS, 2026-11-28): stream bytes could not be downloaded
+
+Run with `cd spikes/s1-rustypipe && cargo run --release -- survey` and `-- fetch <video_id> <out_dir>`.
+
+1. **Only the iOS client works.** For 5 videos x 5 player clients, `Ios` returned streams (still **0 muxed**; 18 to 22 video-only and 5 audio). `Desktop`, `Mobile`, `Tv` and `Android` all **failed with "deobfuscation error"** (`could not extract sig fn name` / `could not get deobf data`). So rustypipe 0.11.4 (the latest release on crates.io) can no longer read YouTube's current player JavaScript. Earlier results (`player()` working) were the iOS fallback.
+2. **The stream URLs return HTTP 403.** Downloading the H.264 360p video-only stream and the AAC audio stream with `curl` (iOS user agent, `Range: bytes=0-`) gave 403 for both. `rustypipe-downloader` 0.3.1 (which also joins video and audio with ffmpeg) got 403 as well, so this is not just my curl flags.
+3. Likely cause (not confirmed): the iOS-client URLs now need a PO token, which rustypipe provides through the separate `rustypipe-botguard` crate. Not tried. It is also possible that this network or IP is being limited. I did not get a ground-truth comparison from another tool (for example yt-dlp).
+
+**Consequence:** the PLAN section 5.2 primary strategy (resolve a URL and play it in `<video>`) is **not proven**, and S2 could not be run even on desktop because no media bytes could be fetched. The risk in PLAN section 9 ("YouTube changes break stream extraction") is real today, and the fallback player (S4, embed + AD_SKIP) now matters more. Next steps for whoever continues:
+- try `rustypipe-botguard` (PO tokens) with the iOS client, and re-run `fetch`;
+- run a one-off comparison with yt-dlp on the same machine to separate "library is stale" from "network blocked";
+- run S4 (embed with injected `AD_SKIP`) in the Tauri desktop window, which needs no stream download.
 
 ## What this means for the playback strategy
 

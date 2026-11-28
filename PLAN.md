@@ -234,7 +234,7 @@ Strategy order, chosen in Phase 0:
 2. **Fallback: embed + blocking.** A dedicated WebView loads `https://www.youtube.com/embed/{id}?autoplay=1&playsinline=1`. The Kotlin plugin calls `WebViewCompat.addDocumentStartJavaScript` for `https://*.youtube.com` (which covers iframes) to inject a JSON prune for `adPlacements`, `playerAds` and `adSlots` plus the ported `AD_SKIP` script. It also blocks ad hosts and paths (`doubleclick.net`, `googleads`, `/pagead/`, `/api/stats/ads`, `/ptracking`) through adblock-rust. Do not replace Tauri's own `WebViewClient`; wrap and delegate to it.
 3. If a video fails on both, skip it silently in reels and mark it bad in the cache for 24 h.
 
-> **Phase 0 note (desktop only, not yet on a phone):** a `rustypipe` 0.11.4 survey returned **0 muxed streams in 10 of 10** devotional results (video-only + audio-only only). If that holds on the device, strategy 1 needs an adaptive pair (and an on-device mux for sharing). See `spikes/RESULTS.md`.
+> **Phase 0 note (desktop only, not yet on a phone):** a `rustypipe` 0.11.4 survey returned **0 muxed streams in 10 of 10** devotional results (video-only + audio-only only). If that holds on the device, strategy 1 needs an adaptive pair (and an on-device mux for sharing). See `spikes/RESULTS.md`. A later desktop run found worse: only rustypipe's iOS client works, and its stream URLs returned HTTP 403, so even the adaptive-pair path is unproven until PO tokens or the embed fallback are tried.
 
 Stream URLs expire (about 6 h). Cache them for 1 h at most and re-resolve on a playback error.
 
