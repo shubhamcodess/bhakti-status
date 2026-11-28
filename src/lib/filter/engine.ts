@@ -4,9 +4,13 @@
  * Ported from Focusify (MIT): scripts/logic-engine.js, `FocusifyLogicEngine.evaluate`
  * https://github.com/shubhamcodess/focusify-yt
  *
- * Scoring is identical to the original. Only two things changed:
+ * Scoring is identical to the original, except:
  *  - `educationalSignals` is now `devotionalSignals` (same +10 boost, same clickbait exemption).
  *  - reason strings say "Devotional" instead of "Educational".
+ *  - Trusted and blocked channels match on the WHOLE normalised channel name (no substring in
+ *    either direction), so short names like "TV" or "Bhakti" cannot match by accident.
+ *  - A trusted channel no longer skips the negative keywords: a blocked word still drops the video.
+ *  - `ambiguousKeywords` (see FilterConfig).
  *
  * The engine holds no topic vocabulary. Every word list comes from the config
  * (see src/data/categories.json and src/data/channels.json).
@@ -17,6 +21,12 @@ export type WordList = string | string[] | undefined | null;
 export interface FilterConfig {
   focusGenre?: string;
   positiveKeywords?: WordList;
+  /**
+   * Names that are also common words or personal names (ram, uma, sai ...). They count like
+   * positive keywords, but only when a devotional signal is also present, and they never feed
+   * the stem-overlap or topic-word boosts. (Deviation from the Focusify original.)
+   */
+  ambiguousKeywords?: WordList;
   negativeKeywords?: WordList;
   whitelistedChannels?: WordList;
   blacklistedChannels?: WordList;
@@ -53,6 +63,11 @@ export function normalizeList(input: WordList): string[] {
   return [];
 }
 
+/** Lowercase, trim and collapse whitespace, for whole-name channel comparison. */
+export function normalizeName(name: string): string {
+  return String(name).toLowerCase().replace(/\s+/g, ' ').trim();
+}
+
 export function containsKeyword(text: string, keyword: string): boolean {
   if (!text || !keyword) return false;
   const escaped = keyword.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -84,46 +99,36 @@ export function evaluate(title = '', channel = '', config: FilterConfig = {}): V
   const focusGenre = (config.focusGenre || '').trim();
   const positiveKeywords = normalizeList(config.positiveKeywords);
   const negativeKeywords = normalizeList(config.negativeKeywords);
-  const whitelistedChannels = normalizeList(config.whitelistedChannels);
-  const blacklistedChannels = normalizeList(config.blacklistedChannels);
+  const whitelistedChannels = normalizeList(config.whitelistedChannels).map(normalizeName);
+  const blacklistedChannels = normalizeList(config.blacklistedChannels).map(normalizeName);
+  const ambiguousKeywords = normalizeList(config.ambiguousKeywords);
   const threshold = Number(config.threshold ?? 40);
   const blockClickbait = Boolean(config.blockClickbait ?? true);
   const devotionalSignals = normalizeList(config.devotionalSignals);
   const clickbaitPhrases = normalizeList(config.clickbaitPhrases);
 
   const cleanTitle = title.toLowerCase().trim();
-  const cleanChannel = channel.toLowerCase().trim();
+  const cleanChannel = normalizeName(channel);
 
   if (!cleanTitle && !cleanChannel) {
     return { score: 50, allow: true, reason: 'Empty video metadata', engine: 'logic', positiveMatches: [], negativeMatches: [] };
   }
 
-  // 0. Channel whitelist and blacklist take priority.
+  // 0. Channel lists match the whole normalised name. Blocked channels always lose; trusted
+  //    channels still go through the negative keyword check below.
+  let trustedChannel = false;
   if (cleanChannel) {
-    for (const wChan of whitelistedChannels) {
-      if (wChan && (cleanChannel.includes(wChan) || wChan.includes(cleanChannel))) {
-        return {
-          score: 100,
-          allow: true,
-          reason: `Channel "${channel}" is on the trusted list`,
-          engine: 'whitelist',
-          positiveMatches: [wChan],
-          negativeMatches: [],
-        };
-      }
+    if (blacklistedChannels.includes(cleanChannel)) {
+      return {
+        score: 0,
+        allow: false,
+        reason: `Channel "${channel}" is on the blocked list`,
+        engine: 'blacklist',
+        positiveMatches: [],
+        negativeMatches: [cleanChannel],
+      };
     }
-    for (const bChan of blacklistedChannels) {
-      if (bChan && (cleanChannel.includes(bChan) || bChan.includes(cleanChannel))) {
-        return {
-          score: 0,
-          allow: false,
-          reason: `Channel "${channel}" is on the blocked list`,
-          engine: 'blacklist',
-          positiveMatches: [],
-          negativeMatches: [bChan],
-        };
-      }
-    }
+    trustedChannel = whitelistedChannels.includes(cleanChannel);
   }
 
   const positiveMatches: string[] = [];
@@ -151,6 +156,17 @@ export function evaluate(title = '', channel = '', config: FilterConfig = {}): V
     };
   }
 
+  if (trustedChannel) {
+    return {
+      score: 100,
+      allow: true,
+      reason: `Channel "${channel}" is on the trusted list`,
+      engine: 'whitelist',
+      positiveMatches: [cleanChannel],
+      negativeMatches: [],
+    };
+  }
+
   // 2. Focus genre and positive keyword matching.
   let genreHits = 0;
   let exactGenreMatch = false;
@@ -175,6 +191,13 @@ export function evaluate(title = '', channel = '', config: FilterConfig = {}): V
   let signalHits = 0;
   for (const tok of devotionalSignals) {
     if (containsKeyword(cleanTitle, tok)) signalHits++;
+  }
+
+  // Ambiguous names only count together with a devotional signal.
+  if (signalHits > 0) {
+    for (const amb of ambiguousKeywords) {
+      if (containsKeyword(cleanTitle, amb) || containsKeyword(cleanChannel, amb)) positiveMatches.push(amb);
+    }
   }
 
   // Shared word stems between the title and the topic/keywords.
