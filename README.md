@@ -17,6 +17,19 @@ Built with Tauri v2 (Rust shell), Svelte 5 and a small Kotlin layer. The release
 
 On Xiaomi/Redmi phones installing with `adb install` also needs **Install via USB** switched on in Developer options.
 
+## Updates
+
+The app checks this repo's latest GitHub release each time it starts. When a newer version exists, the home screen shows **Update now**: it downloads the APK, checks its SHA-256 and signing key, and opens Android's installer. The first time, Android asks to allow **Install unknown apps** for Bhakti Status.
+
+Cutting a release (maintainer):
+
+```bash
+scripts/release.sh          # tags origin/main as the next patch version (or: minor, major, 1.2.3) and pushes the tag
+scripts/get-apk.sh          # downloads the latest release APK to ./apk and installs it over adb if a phone is connected
+```
+
+CI sets the app version from the tag (v1.2.3 becomes versionName 1.2.3, versionCode 1002003) and attaches the APK to the release. In-place updates only work when every release is signed with the **same release key**, so the `ANDROID_KEYSTORE_*` secrets below must be set before the first release.
+
 ## How it works
 
 1. Browsing shows a list of short videos (titles and thumbnails only, nothing is downloaded).
@@ -47,4 +60,4 @@ A release key is read from `src-tauri/gen/android/keystore.properties` (git-igno
 
 ## Privacy
 
-No analytics, no accounts, no telemetry. The app talks only to YouTube to search and download the video you pick.
+No analytics, no accounts, no telemetry. The app talks only to YouTube (to search and download the video you pick) and to GitHub (to check this repo's latest release for updates).

@@ -29,3 +29,6 @@ keystore*.properties
 # Debug dumps from YouTube extractors can contain YouTube's page and player code
 **/rustypipe_reports/
 **/rustypipe_cache.json
+
+# APKs downloaded by scripts/get-apk.sh
+apk/
