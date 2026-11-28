@@ -1,0 +1,18 @@
+{
+  "_note": "Global devotional filter defaults, merged under each category's own filter block. Replaces Focusify's educational signals (PLAN.md section 3.1).",
+  "devotionalSignals": [
+    "bhajan", "bhajans", "aarti", "arti", "chalisa", "kirtan", "mantra", "stuti", "stotra", "stotram",
+    "katha", "jaap", "japa", "darshan", "bhakti", "bhakt", "path", "sundarkand", "vandana", "abhang",
+    "भजन", "आरती", "चालीसा", "कीर्तन", "मंत्र", "स्तुति", "स्तोत्र", "कथा", "जाप", "दर्शन", "भक्ति", "पाठ", "सुंदरकांड", "वंदना"
+  ],
+  "negativeKeywords": [
+    "prank", "reaction", "roast", "comedy", "news", "vlog", "item song", "dj remix", "trailer", "gameplay",
+    "funny", "meme", "full movie", "romantic", "sexy", "hot", "bigg boss", "serial",
+    "पैरोडी", "कॉमेडी", "न्यूज़"
+  ],
+  "clickbaitPhrases": [
+    "you won't believe", "gone wrong", "must watch before", "100% guaranteed", "shocking", "viral",
+    "share karo", "ignore mat karna"
+  ],
+  "threshold": 50
+}

@@ -1,0 +1,12 @@
+{
+  "_note": "Default North-Indian weekday deities (PLAN.md section 4.2). 0 = Sunday. Regional variants can add entries to `also`.",
+  "days": [
+    { "day": 0, "name": { "en": "Sunday", "hi": "रविवार" }, "deity": "surya-dev", "also": ["vishnu"] },
+    { "day": 1, "name": { "en": "Monday", "hi": "सोमवार" }, "deity": "shiva", "also": ["parvati"] },
+    { "day": 2, "name": { "en": "Tuesday", "hi": "मंगलवार" }, "deity": "hanuman", "also": ["ganesh", "durga", "murugan"] },
+    { "day": 3, "name": { "en": "Wednesday", "hi": "बुधवार" }, "deity": "ganesh", "also": ["krishna", "vitthal"] },
+    { "day": 4, "name": { "en": "Thursday", "hi": "गुरुवार" }, "deity": "vishnu", "also": ["sai-baba"] },
+    { "day": 5, "name": { "en": "Friday", "hi": "शुक्रवार" }, "deity": "lakshmi", "also": ["durga", "santoshi-mata", "vaishno-devi"] },
+    { "day": 6, "name": { "en": "Saturday", "hi": "शनिवार" }, "deity": "shani-dev", "also": ["hanuman"] }
+  ]
+}

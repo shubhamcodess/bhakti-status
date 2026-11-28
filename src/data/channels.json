@@ -1,0 +1,18 @@
+{
+  "_note": "Matched by case-insensitive substring on the channel display name (same rule as Focusify's whitelist). Names only; no IDs are guessed. Curate on a real phone against the feed in issue 2.",
+  "trusted": [
+    "T-Series Bhakti Sagar",
+    "Shemaroo Bhakti",
+    "Tilak",
+    "Rajshri Soul",
+    "Sanskar TV",
+    "Aastha Bhajan",
+    "ISKCON",
+    "Saregama Bhakti",
+    "Zee Music Bhakti",
+    "Hanuman Chalisa Bhakti",
+    "Ambey Bhakti",
+    "Bhakti Sagar"
+  ],
+  "blocked": []
+}

@@ -1,0 +1,517 @@
+{
+  "_source": [
+    "Drik Panchang, New Delhi: https://www.drikpanchang.com/calendars/hindu/hinducalendar.html?year=2026 (fetched 2026-11-28)",
+    "Cross-check: https://www.timeanddate.com/holidays/india/2026 (independent publisher) and https://freepanchang.org/festivals/2026/ (says it follows Drik, so only a partial cross-check)"
+  ],
+  "_notes": [
+    "Drik page text was truncated in October 2026; dates from Durga Ashtami onward were read from a summary of the rest of the page and agree with freepanchang.org and, where listed, timeanddate.com. OWNER: re-check Maha Navami (19 Oct, same day as Ashtami on freepanchang.org) on Drik's Navratri page.",
+    "Govardhan Puja: Drik and freepanchang.org say 10 Nov; timeanddate.com says 9 Nov. 10 Nov kept (Pratipada at sunrise).",
+    "Ram Navami: Smarta 26 Mar (used), ISKCON 27 Mar. Dev Uthani Ekadashi: Smarta 20 Nov (used), Vaishnava 21 Nov.",
+    "Festivals timeanddate.com does not list rest on Drik plus freepanchang.org only: Chaitra Navratri, Hanuman Jayanti, Akshaya Tritiya, Nag Panchami, Anant Chaturdashi, Dhanteras, Dev Uthani Ekadashi, Tulsi Vivah, Kartik Purnima, Gita Jayanti."
+  ],
+  "_region": "North India (New Delhi)",
+  "_checked": "2026-11-28",
+  "festivals": [
+    {
+      "id": "makar-sankranti-2026",
+      "date": "2026-01-14",
+      "endDate": null,
+      "name": {
+        "en": "Makar Sankranti",
+        "hi": "मकर संक्रांति"
+      },
+      "categoryIds": [
+        "surya-dev",
+        "vishnu"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "vasant-panchami-2026",
+      "date": "2026-01-23",
+      "endDate": null,
+      "name": {
+        "en": "Vasant Panchami",
+        "hi": "वसंत पंचमी"
+      },
+      "categoryIds": [
+        "saraswati"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "maha-shivaratri-2026",
+      "date": "2026-02-15",
+      "endDate": null,
+      "name": {
+        "en": "Maha Shivaratri",
+        "hi": "महाशिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva",
+        "parvati"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 5
+    },
+    {
+      "id": "holika-dahan-2026",
+      "date": "2026-03-03",
+      "endDate": null,
+      "name": {
+        "en": "Holika Dahan",
+        "hi": "होलिका दहन"
+      },
+      "categoryIds": [
+        "vishnu",
+        "krishna"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "holi-2026",
+      "date": "2026-03-04",
+      "endDate": null,
+      "name": {
+        "en": "Holi",
+        "hi": "होली"
+      },
+      "categoryIds": [
+        "krishna",
+        "radha-krishna"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 5
+    },
+    {
+      "id": "chaitra-navratri-2026",
+      "date": "2026-03-19",
+      "endDate": "2026-03-27",
+      "name": {
+        "en": "Chaitra Navratri",
+        "hi": "चैत्र नवरात्रि"
+      },
+      "categoryIds": [
+        "durga"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "ram-navami-2026",
+      "date": "2026-03-26",
+      "endDate": null,
+      "name": {
+        "en": "Ram Navami",
+        "hi": "राम नवमी"
+      },
+      "categoryIds": [
+        "ram",
+        "hanuman"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "hanuman-jayanti-2026",
+      "date": "2026-04-02",
+      "endDate": null,
+      "name": {
+        "en": "Hanuman Jayanti",
+        "hi": "हनुमान जयंती"
+      },
+      "categoryIds": [
+        "hanuman",
+        "ram"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "akshaya-tritiya-2026",
+      "date": "2026-04-19",
+      "endDate": null,
+      "name": {
+        "en": "Akshaya Tritiya",
+        "hi": "अक्षय तृतीया"
+      },
+      "categoryIds": [
+        "lakshmi",
+        "vishnu"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "rath-yatra-2026",
+      "date": "2026-07-16",
+      "endDate": null,
+      "name": {
+        "en": "Rath Yatra",
+        "hi": "रथ यात्रा"
+      },
+      "categoryIds": [
+        "jagannath"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "guru-purnima-2026",
+      "date": "2026-07-29",
+      "endDate": null,
+      "name": {
+        "en": "Guru Purnima",
+        "hi": "गुरु पूर्णिमा"
+      },
+      "categoryIds": [
+        "shiva",
+        "sai-baba",
+        "vishnu"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "nag-panchami-2026",
+      "date": "2026-08-17",
+      "endDate": null,
+      "name": {
+        "en": "Nag Panchami",
+        "hi": "नाग पंचमी"
+      },
+      "categoryIds": [
+        "shiva"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "raksha-bandhan-2026",
+      "date": "2026-08-28",
+      "endDate": null,
+      "name": {
+        "en": "Raksha Bandhan",
+        "hi": "रक्षा बंधन"
+      },
+      "categoryIds": [
+        "krishna",
+        "vishnu"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "janmashtami-2026",
+      "date": "2026-09-04",
+      "endDate": null,
+      "name": {
+        "en": "Krishna Janmashtami",
+        "hi": "कृष्ण जन्माष्टमी"
+      },
+      "categoryIds": [
+        "krishna",
+        "radha-krishna"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 5
+    },
+    {
+      "id": "ganesh-chaturthi-2026",
+      "date": "2026-09-14",
+      "endDate": null,
+      "name": {
+        "en": "Ganesh Chaturthi",
+        "hi": "गणेश चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 7
+    },
+    {
+      "id": "anant-chaturdashi-2026",
+      "date": "2026-09-25",
+      "endDate": null,
+      "name": {
+        "en": "Anant Chaturdashi (Ganesh Visarjan)",
+        "hi": "अनंत चतुर्दशी"
+      },
+      "categoryIds": [
+        "ganesh",
+        "vishnu"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "sharad-navratri-2026",
+      "date": "2026-10-11",
+      "endDate": "2026-10-19",
+      "name": {
+        "en": "Sharad Navratri",
+        "hi": "शारदीय नवरात्रि"
+      },
+      "categoryIds": [
+        "durga",
+        "lakshmi",
+        "saraswati"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 7
+    },
+    {
+      "id": "durga-ashtami-2026",
+      "date": "2026-10-19",
+      "endDate": null,
+      "name": {
+        "en": "Durga Ashtami / Maha Navami",
+        "hi": "दुर्गा अष्टमी"
+      },
+      "categoryIds": [
+        "durga"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "dussehra-2026",
+      "date": "2026-10-20",
+      "endDate": null,
+      "name": {
+        "en": "Vijayadashami (Dussehra)",
+        "hi": "विजयादशमी (दशहरा)"
+      },
+      "categoryIds": [
+        "ram",
+        "durga"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "karwa-chauth-2026",
+      "date": "2026-10-29",
+      "endDate": null,
+      "name": {
+        "en": "Karwa Chauth",
+        "hi": "करवा चौथ"
+      },
+      "categoryIds": [
+        "parvati",
+        "shiva"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "dhanteras-2026",
+      "date": "2026-11-06",
+      "endDate": null,
+      "name": {
+        "en": "Dhanteras",
+        "hi": "धनतेरस"
+      },
+      "categoryIds": [
+        "lakshmi"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "naraka-chaturdashi-2026",
+      "date": "2026-11-08",
+      "endDate": null,
+      "name": {
+        "en": "Naraka Chaturdashi",
+        "hi": "नरक चतुर्दशी"
+      },
+      "categoryIds": [
+        "hanuman",
+        "krishna"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "diwali-2026",
+      "date": "2026-11-08",
+      "endDate": null,
+      "name": {
+        "en": "Diwali",
+        "hi": "दीपावली"
+      },
+      "categoryIds": [
+        "lakshmi",
+        "ganesh",
+        "ram"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 7
+    },
+    {
+      "id": "govardhan-puja-2026",
+      "date": "2026-11-10",
+      "endDate": null,
+      "name": {
+        "en": "Govardhan Puja",
+        "hi": "गोवर्धन पूजा"
+      },
+      "categoryIds": [
+        "krishna"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "bhai-dooj-2026",
+      "date": "2026-11-11",
+      "endDate": null,
+      "name": {
+        "en": "Bhai Dooj",
+        "hi": "भाई दूज"
+      },
+      "categoryIds": [
+        "krishna"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "chhath-puja-2026",
+      "date": "2026-11-15",
+      "endDate": null,
+      "name": {
+        "en": "Chhath Puja",
+        "hi": "छठ पूजा"
+      },
+      "categoryIds": [
+        "surya-dev"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "dev-uthani-ekadashi-2026",
+      "date": "2026-11-20",
+      "endDate": null,
+      "name": {
+        "en": "Dev Uthani Ekadashi",
+        "hi": "देवउठनी एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "tulsi-vivah-2026",
+      "date": "2026-11-21",
+      "endDate": null,
+      "name": {
+        "en": "Tulsi Vivah",
+        "hi": "तुलसी विवाह"
+      },
+      "categoryIds": [
+        "vishnu",
+        "krishna"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "kartik-purnima-2026",
+      "date": "2026-11-24",
+      "endDate": null,
+      "name": {
+        "en": "Kartik Purnima",
+        "hi": "कार्तिक पूर्णिमा"
+      },
+      "categoryIds": [
+        "shiva",
+        "vishnu"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    },
+    {
+      "id": "gita-jayanti-2026",
+      "date": "2026-12-20",
+      "endDate": null,
+      "name": {
+        "en": "Gita Jayanti",
+        "hi": "गीता जयंती"
+      },
+      "categoryIds": [
+        "krishna"
+      ],
+      "regions": [
+        "all"
+      ],
+      "leadDays": 3
+    }
+  ]
+}

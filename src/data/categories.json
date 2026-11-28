@@ -1,0 +1,1416 @@
+[
+  {
+    "id": "ganesh",
+    "kind": "deity",
+    "name": {
+      "en": "Ganesh Ji",
+      "hi": "गणेश जी"
+    },
+    "aliases": [
+      "ganesh",
+      "ganesha",
+      "ganpati",
+      "bappa",
+      "vinayak",
+      "gajanan",
+      "lambodar",
+      "गणेश",
+      "गणपति",
+      "बप्पा"
+    ],
+    "color": "#F76707",
+    "days": [
+      3
+    ],
+    "contentTypes": [
+      "aarti",
+      "bhajan",
+      "mantra",
+      "chalisa",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "ganesh bhajan",
+        "गणेश भजन",
+        "ganpati bappa songs"
+      ],
+      "aarti": [
+        "ganesh aarti",
+        "जय गणेश देवा आरती"
+      ],
+      "mantra": [
+        "ganesh mantra jaap",
+        "ॐ गं गणपतये नमः"
+      ],
+      "status": [
+        "ganpati bappa status",
+        "ganesh ji whatsapp status"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Ganesh devotional",
+      "positiveKeywords": "ganesh, ganpati, ganesha, bappa, vinayak, गणेश, गणपति",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "shiva",
+    "kind": "deity",
+    "name": {
+      "en": "Shiv Ji",
+      "hi": "शिव जी"
+    },
+    "aliases": [
+      "shiv",
+      "shiva",
+      "shankar",
+      "mahadev",
+      "bholenath",
+      "bhole baba",
+      "mahakal",
+      "shambhu",
+      "शिव",
+      "शंकर",
+      "महादेव",
+      "भोलेनाथ",
+      "महाकाल"
+    ],
+    "color": "#1C7ED6",
+    "days": [
+      1
+    ],
+    "contentTypes": [
+      "bhajan",
+      "aarti",
+      "mantra",
+      "kirtan",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "shiv bhajan",
+        "शिव भजन",
+        "bholenath bhajan"
+      ],
+      "aarti": [
+        "om jai shiv omkara aarti",
+        "शिव आरती"
+      ],
+      "mantra": [
+        "om namah shivay jaap",
+        "महामृत्युंजय मंत्र"
+      ],
+      "status": [
+        "mahadev status",
+        "bholenath whatsapp status"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Shiva devotional",
+      "positiveKeywords": "shiv, shiva, shankar, mahadev, bholenath, mahakal, शिव, शंकर, महादेव, भोलेनाथ",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "parvati",
+    "kind": "deity",
+    "name": {
+      "en": "Parvati Mata",
+      "hi": "पार्वती माता"
+    },
+    "aliases": [
+      "parvati",
+      "gauri",
+      "uma",
+      "girija",
+      "shivshakti",
+      "पार्वती",
+      "गौरी"
+    ],
+    "color": "#D6336C",
+    "days": [
+      1
+    ],
+    "contentTypes": [
+      "bhajan",
+      "aarti",
+      "stuti",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "parvati mata bhajan",
+        "पार्वती माता भजन",
+        "gauri maa aarti"
+      ],
+      "aarti": [
+        "jai parvati mata aarti",
+        "पार्वती माता आरती"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Parvati devotional",
+      "positiveKeywords": "parvati, gauri, uma, girija, पार्वती, गौरी",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "durga",
+    "kind": "deity",
+    "name": {
+      "en": "Durga Maa",
+      "hi": "दुर्गा माँ"
+    },
+    "aliases": [
+      "durga",
+      "durge",
+      "ambe",
+      "mata rani",
+      "sherawali",
+      "jagdamba",
+      "navdurga",
+      "दुर्गा",
+      "अम्बे",
+      "माता रानी",
+      "शेरावाली"
+    ],
+    "color": "#E03131",
+    "days": [
+      2,
+      5
+    ],
+    "contentTypes": [
+      "aarti",
+      "bhajan",
+      "chalisa",
+      "mantra",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "durga maa bhajan",
+        "दुर्गा माँ भजन",
+        "mata rani bhajan"
+      ],
+      "chalisa": [
+        "durga chalisa",
+        "दुर्गा चालीसा"
+      ],
+      "aarti": [
+        "ambe maa aarti",
+        "जय अम्बे गौरी आरती"
+      ],
+      "status": [
+        "durga maa status",
+        "mata rani whatsapp status"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Durga devotional",
+      "positiveKeywords": "durga, ambe, mata, maa, sherawali, jagdamba, दुर्गा, अम्बे, माता",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "kali",
+    "kind": "deity",
+    "name": {
+      "en": "Kali Maa",
+      "hi": "काली माँ"
+    },
+    "aliases": [
+      "kali",
+      "kaali",
+      "mahakali",
+      "bhadrakali",
+      "काली",
+      "महाकाली"
+    ],
+    "color": "#7048E8",
+    "days": [
+      2,
+      6
+    ],
+    "contentTypes": [
+      "bhajan",
+      "aarti",
+      "chalisa",
+      "mantra"
+    ],
+    "queries": {
+      "default": [
+        "kali maa bhajan",
+        "काली माँ भजन",
+        "mahakali aarti"
+      ],
+      "chalisa": [
+        "kali chalisa",
+        "काली चालीसा"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Kali devotional",
+      "positiveKeywords": "kali, kaali, mahakali, maa, काली, महाकाली",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "lakshmi",
+    "kind": "deity",
+    "name": {
+      "en": "Lakshmi Maa",
+      "hi": "लक्ष्मी माँ"
+    },
+    "aliases": [
+      "lakshmi",
+      "laxmi",
+      "mahalakshmi",
+      "padma",
+      "sri",
+      "लक्ष्मी",
+      "महालक्ष्मी"
+    ],
+    "color": "#F59F00",
+    "days": [
+      5
+    ],
+    "contentTypes": [
+      "aarti",
+      "bhajan",
+      "mantra",
+      "stuti",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "laxmi maa bhajan",
+        "लक्ष्मी माँ भजन",
+        "mahalakshmi aarti"
+      ],
+      "aarti": [
+        "om jai lakshmi mata aarti",
+        "लक्ष्मी आरती"
+      ],
+      "mantra": [
+        "lakshmi mantra jaap",
+        "महालक्ष्मी मंत्र"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Lakshmi devotional",
+      "positiveKeywords": "lakshmi, laxmi, mahalakshmi, लक्ष्मी, महालक्ष्मी",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "saraswati",
+    "kind": "deity",
+    "name": {
+      "en": "Saraswati Maa",
+      "hi": "सरस्वती माँ"
+    },
+    "aliases": [
+      "saraswati",
+      "sarasvati",
+      "sharda",
+      "veena vadini",
+      "vagdevi",
+      "सरस्वती",
+      "शारदा"
+    ],
+    "color": "#4C6EF5",
+    "days": [
+      4
+    ],
+    "contentTypes": [
+      "bhajan",
+      "aarti",
+      "mantra",
+      "stuti"
+    ],
+    "queries": {
+      "default": [
+        "saraswati maa bhajan",
+        "सरस्वती माँ भजन",
+        "saraswati vandana"
+      ],
+      "aarti": [
+        "saraswati maa aarti",
+        "सरस्वती आरती"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Saraswati devotional",
+      "positiveKeywords": "saraswati, sharda, vagdevi, सरस्वती, शारदा",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "vishnu",
+    "kind": "deity",
+    "name": {
+      "en": "Vishnu Ji",
+      "hi": "विष्णु जी"
+    },
+    "aliases": [
+      "vishnu",
+      "narayan",
+      "hari",
+      "vishnu bhagwan",
+      "satyanarayan",
+      "विष्णु",
+      "नारायण",
+      "हरि"
+    ],
+    "color": "#1098AD",
+    "days": [
+      0,
+      4
+    ],
+    "contentTypes": [
+      "bhajan",
+      "aarti",
+      "mantra",
+      "katha",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "vishnu bhajan",
+        "विष्णु भजन",
+        "narayan bhajan"
+      ],
+      "aarti": [
+        "om jai jagdish hare aarti",
+        "विष्णु आरती"
+      ],
+      "mantra": [
+        "vishnu sahasranamam",
+        "ॐ नमो नारायणाय जाप"
+      ],
+      "katha": [
+        "satyanarayan katha",
+        "सत्यनारायण कथा"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Vishnu devotional",
+      "positiveKeywords": "vishnu, narayan, hari, satyanarayan, विष्णु, नारायण",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "krishna",
+    "kind": "deity",
+    "name": {
+      "en": "Krishna",
+      "hi": "कृष्ण"
+    },
+    "aliases": [
+      "krishna",
+      "krishn",
+      "kanha",
+      "kanhaiya",
+      "govind",
+      "gopal",
+      "murari",
+      "madhav",
+      "कृष्ण",
+      "कान्हा",
+      "कन्हैया",
+      "गोविंद",
+      "गोपाल"
+    ],
+    "color": "#3B5BDB",
+    "days": [
+      3,
+      0
+    ],
+    "contentTypes": [
+      "bhajan",
+      "kirtan",
+      "aarti",
+      "katha",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "krishna bhajan",
+        "कृष्ण भजन",
+        "kanha bhajan"
+      ],
+      "aarti": [
+        "aarti kunj bihari ki",
+        "आरती कुंज बिहारी की"
+      ],
+      "status": [
+        "krishna status",
+        "kanha ji whatsapp status"
+      ],
+      "katha": [
+        "krishna katha",
+        "श्रीमद्भागवत कथा"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Krishna devotional",
+      "positiveKeywords": "krishna, kanha, kanhaiya, govind, gopal, murari, कृष्ण, कान्हा, कन्हैया",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "radha-krishna",
+    "kind": "deity",
+    "name": {
+      "en": "Radha-Krishna",
+      "hi": "राधा-कृष्ण"
+    },
+    "aliases": [
+      "radha krishna",
+      "radhe krishna",
+      "radhe radhe",
+      "radha rani",
+      "shyam",
+      "barsana",
+      "राधे कृष्ण",
+      "राधे राधे",
+      "राधा रानी",
+      "श्याम"
+    ],
+    "color": "#E64980",
+    "days": [
+      5
+    ],
+    "contentTypes": [
+      "bhajan",
+      "kirtan",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "radha krishna bhajan",
+        "राधे कृष्ण भजन",
+        "radhe radhe bhajan"
+      ],
+      "status": [
+        "radha krishna status",
+        "radhe radhe whatsapp status"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Radha Krishna devotional",
+      "positiveKeywords": "radha, radhe, krishna, shyam, राधा, राधे, कृष्ण",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "ram",
+    "kind": "deity",
+    "name": {
+      "en": "Ram Ji",
+      "hi": "राम जी"
+    },
+    "aliases": [
+      "ram",
+      "shri ram",
+      "raam",
+      "raghunath",
+      "siya ram",
+      "ramji",
+      "jai shree ram",
+      "राम",
+      "श्री राम",
+      "सियाराम",
+      "रघुनाथ"
+    ],
+    "color": "#F08C00",
+    "days": [
+      4
+    ],
+    "contentTypes": [
+      "bhajan",
+      "aarti",
+      "chalisa",
+      "katha",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "ram bhajan",
+        "राम भजन",
+        "shri ram bhajan"
+      ],
+      "aarti": [
+        "shri ram aarti",
+        "आरती श्री रामचन्द्र"
+      ],
+      "katha": [
+        "ramayan katha",
+        "रामायण कथा"
+      ],
+      "chalisa": [
+        "ram chalisa",
+        "राम चालीसा"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Ram devotional",
+      "positiveKeywords": "ram, shri ram, siya ram, raghunath, jai shree ram, राम, श्री राम, सियाराम",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "hanuman",
+    "kind": "deity",
+    "name": {
+      "en": "Hanuman Ji",
+      "hi": "हनुमान जी"
+    },
+    "aliases": [
+      "hanuman",
+      "bajrang bali",
+      "bajrangbali",
+      "maruti",
+      "anjaneya",
+      "pawan putra",
+      "hanumanji",
+      "हनुमान",
+      "बजरंगबली",
+      "बजरंग बली",
+      "मारुति"
+    ],
+    "color": "#E8590C",
+    "days": [
+      2,
+      6
+    ],
+    "contentTypes": [
+      "chalisa",
+      "bhajan",
+      "aarti",
+      "sundarkand",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "hanuman bhajan",
+        "हनुमान भजन",
+        "hanuman ji ke bhajan"
+      ],
+      "chalisa": [
+        "hanuman chalisa",
+        "हनुमान चालीसा"
+      ],
+      "sundarkand": [
+        "sundarkand path",
+        "सुंदरकांड पाठ"
+      ],
+      "aarti": [
+        "hanuman ji ki aarti",
+        "आरती कीजै हनुमान लला की"
+      ],
+      "status": [
+        "hanuman ji status",
+        "bajrang bali whatsapp status"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Hanuman devotional",
+      "positiveKeywords": "hanuman, bajrang, maruti, chalisa, sundarkand, हनुमान, बजरंग",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "sai-baba",
+    "kind": "deity",
+    "name": {
+      "en": "Sai Baba",
+      "hi": "साईं बाबा"
+    },
+    "aliases": [
+      "sai baba",
+      "sai",
+      "shirdi",
+      "shirdi sai",
+      "saibaba",
+      "साईं बाबा",
+      "साईं",
+      "शिरडी"
+    ],
+    "color": "#2F9E44",
+    "days": [
+      4
+    ],
+    "contentTypes": [
+      "aarti",
+      "bhajan",
+      "chalisa",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "sai baba bhajan",
+        "साईं बाबा भजन",
+        "shirdi sai bhajan"
+      ],
+      "aarti": [
+        "sai baba aarti",
+        "साईं आरती"
+      ],
+      "chalisa": [
+        "sai chalisa",
+        "साईं चालीसा"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Sai Baba devotional",
+      "positiveKeywords": "sai, saibaba, shirdi, साईं, शिरडी",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "shani-dev",
+    "kind": "deity",
+    "name": {
+      "en": "Shani Dev",
+      "hi": "शनि देव"
+    },
+    "aliases": [
+      "shani",
+      "shani dev",
+      "shanidev",
+      "shanaishchara",
+      "शनि",
+      "शनि देव",
+      "शनिदेव"
+    ],
+    "color": "#495057",
+    "days": [
+      6
+    ],
+    "contentTypes": [
+      "aarti",
+      "chalisa",
+      "mantra",
+      "bhajan"
+    ],
+    "queries": {
+      "default": [
+        "shani dev bhajan",
+        "शनि देव भजन",
+        "shani dev aarti"
+      ],
+      "chalisa": [
+        "shani chalisa",
+        "शनि चालीसा"
+      ],
+      "aarti": [
+        "jai jai shani dev aarti",
+        "शनि देव आरती"
+      ],
+      "mantra": [
+        "shani mantra jaap",
+        "शनि मंत्र"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Shani Dev devotional",
+      "positiveKeywords": "shani, shanidev, शनि, शनिदेव",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "surya-dev",
+    "kind": "deity",
+    "name": {
+      "en": "Surya Dev",
+      "hi": "सूर्य देव"
+    },
+    "aliases": [
+      "surya",
+      "surya dev",
+      "suryadev",
+      "surya narayan",
+      "aditya",
+      "सूर्य",
+      "सूर्य देव",
+      "आदित्य"
+    ],
+    "color": "#FAB005",
+    "days": [
+      0
+    ],
+    "contentTypes": [
+      "aarti",
+      "mantra",
+      "bhajan",
+      "stuti"
+    ],
+    "queries": {
+      "default": [
+        "surya dev bhajan",
+        "सूर्य देव भजन",
+        "surya dev aarti"
+      ],
+      "aarti": [
+        "om jai surya bhagwan aarti",
+        "सूर्य देव आरती"
+      ],
+      "mantra": [
+        "surya mantra",
+        "आदित्य हृदय स्तोत्र"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Surya Dev devotional",
+      "positiveKeywords": "surya, suryadev, aditya, सूर्य, आदित्य",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "khatu-shyam",
+    "kind": "deity",
+    "name": {
+      "en": "Khatu Shyam",
+      "hi": "खाटू श्याम"
+    },
+    "aliases": [
+      "khatu shyam",
+      "khatushyam",
+      "baba shyam",
+      "shyam baba",
+      "hare ka sahara",
+      "खाटू श्याम",
+      "श्याम बाबा"
+    ],
+    "color": "#0B7285",
+    "days": [
+      0
+    ],
+    "contentTypes": [
+      "bhajan",
+      "aarti",
+      "kirtan",
+      "status"
+    ],
+    "queries": {
+      "default": [
+        "khatu shyam bhajan",
+        "खाटू श्याम भजन",
+        "baba shyam bhajan"
+      ],
+      "aarti": [
+        "khatu shyam aarti",
+        "खाटू श्याम आरती"
+      ],
+      "status": [
+        "khatu shyam status",
+        "baba shyam whatsapp status"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Khatu Shyam devotional",
+      "positiveKeywords": "khatu, shyam, baba shyam, खाटू, श्याम",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "santoshi-mata",
+    "kind": "deity",
+    "name": {
+      "en": "Santoshi Mata",
+      "hi": "संतोषी माता"
+    },
+    "aliases": [
+      "santoshi",
+      "santoshi mata",
+      "santoshi maa",
+      "संतोषी",
+      "संतोषी माता"
+    ],
+    "color": "#C2255C",
+    "days": [
+      5
+    ],
+    "contentTypes": [
+      "aarti",
+      "bhajan",
+      "katha"
+    ],
+    "queries": {
+      "default": [
+        "santoshi mata bhajan",
+        "संतोषी माता भजन",
+        "santoshi maa aarti"
+      ],
+      "aarti": [
+        "santoshi mata aarti",
+        "संतोषी माता आरती"
+      ],
+      "katha": [
+        "santoshi mata vrat katha",
+        "संतोषी माता व्रत कथा"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Santoshi Mata devotional",
+      "positiveKeywords": "santoshi, संतोषी",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "vaishno-devi",
+    "kind": "deity",
+    "name": {
+      "en": "Vaishno Devi",
+      "hi": "वैष्णो देवी"
+    },
+    "aliases": [
+      "vaishno devi",
+      "vaishno mata",
+      "jai mata di",
+      "trikuta",
+      "माता वैष्णो देवी",
+      "वैष्णो देवी",
+      "जय माता दी"
+    ],
+    "color": "#D9480F",
+    "days": [
+      5,
+      2
+    ],
+    "contentTypes": [
+      "bhajan",
+      "aarti",
+      "status",
+      "kirtan"
+    ],
+    "queries": {
+      "default": [
+        "vaishno devi bhajan",
+        "वैष्णो देवी भजन",
+        "jai mata di bhajan"
+      ],
+      "aarti": [
+        "vaishno devi aarti",
+        "वैष्णो देवी आरती"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Vaishno Devi devotional",
+      "positiveKeywords": "vaishno, mata, jai mata di, वैष्णो, माता",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "jagannath",
+    "kind": "deity",
+    "name": {
+      "en": "Jagannath",
+      "hi": "जगन्नाथ"
+    },
+    "aliases": [
+      "jagannath",
+      "jagannatha",
+      "puri jagannath",
+      "jai jagannath",
+      "जगन्नाथ"
+    ],
+    "color": "#E67700",
+    "days": [
+      4
+    ],
+    "contentTypes": [
+      "bhajan",
+      "aarti",
+      "kirtan"
+    ],
+    "queries": {
+      "default": [
+        "jagannath bhajan",
+        "जगन्नाथ भजन",
+        "jai jagannath song"
+      ],
+      "aarti": [
+        "jagannath aarti",
+        "जगन्नाथ आरती"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Jagannath devotional",
+      "positiveKeywords": "jagannath, jagannatha, puri, जगन्नाथ",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "vitthal",
+    "kind": "deity",
+    "name": {
+      "en": "Vitthal",
+      "hi": "विठ्ठल"
+    },
+    "aliases": [
+      "vitthal",
+      "vithoba",
+      "panduranga",
+      "pandharpur",
+      "vithal",
+      "विठ्ठल",
+      "विठोबा",
+      "पांडुरंग"
+    ],
+    "color": "#5F3DC4",
+    "days": [
+      3
+    ],
+    "contentTypes": [
+      "bhajan",
+      "kirtan",
+      "aarti"
+    ],
+    "queries": {
+      "default": [
+        "vitthal bhajan",
+        "विठ्ठल भजन",
+        "vitthal abhang"
+      ],
+      "aarti": [
+        "yuge atthavis vitthal aarti",
+        "विठ्ठल आरती"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Vitthal devotional",
+      "positiveKeywords": "vitthal, vithoba, panduranga, pandharpur, abhang, विठ्ठल, विठोबा",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "murugan",
+    "kind": "deity",
+    "name": {
+      "en": "Murugan",
+      "hi": "मुरुगन"
+    },
+    "aliases": [
+      "murugan",
+      "kartikeya",
+      "kartikey",
+      "subramanya",
+      "skanda",
+      "kumaraswamy",
+      "मुरुगन",
+      "कार्तिकेय"
+    ],
+    "color": "#C92A2A",
+    "days": [
+      2
+    ],
+    "contentTypes": [
+      "bhajan",
+      "mantra",
+      "stuti"
+    ],
+    "queries": {
+      "default": [
+        "murugan bhajan",
+        "முருகன் பாடல்",
+        "kartikeya bhajan"
+      ],
+      "mantra": [
+        "murugan mantra",
+        "kanda sashti kavasam"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Murugan devotional",
+      "positiveKeywords": "murugan, kartikeya, subramanya, skanda, முருகன், कार्तिकेय",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "ayyappa",
+    "kind": "deity",
+    "name": {
+      "en": "Ayyappa",
+      "hi": "अय्यप्पा"
+    },
+    "aliases": [
+      "ayyappa",
+      "ayyappan",
+      "sabarimala",
+      "swami ayyappa",
+      "manikandan",
+      "अय्यप्पा",
+      "सबरीमाला"
+    ],
+    "color": "#0C8599",
+    "days": [
+      6
+    ],
+    "contentTypes": [
+      "bhajan",
+      "mantra",
+      "kirtan"
+    ],
+    "queries": {
+      "default": [
+        "ayyappa bhajan",
+        "ayyappa songs",
+        "swami ayyappa devotional"
+      ],
+      "mantra": [
+        "harivarasanam",
+        "ayyappa saranam"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Ayyappa devotional",
+      "positiveKeywords": "ayyappa, ayyappan, sabarimala, swami, अय्यप्पा",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "balaji",
+    "kind": "deity",
+    "name": {
+      "en": "Balaji",
+      "hi": "बालाजी"
+    },
+    "aliases": [
+      "balaji",
+      "venkateswara",
+      "venkateshwara",
+      "tirupati",
+      "govinda",
+      "srinivasa",
+      "बालाजी",
+      "वेंकटेश्वर",
+      "तिरुपति"
+    ],
+    "color": "#AE3EC9",
+    "days": [
+      4,
+      6
+    ],
+    "contentTypes": [
+      "bhajan",
+      "aarti",
+      "mantra",
+      "stuti",
+      "kirtan"
+    ],
+    "queries": {
+      "default": [
+        "balaji bhajan",
+        "बालाजी भजन",
+        "venkateswara suprabhatam"
+      ],
+      "mantra": [
+        "venkateswara suprabhatam",
+        "govinda namalu"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Balaji devotional",
+      "positiveKeywords": "balaji, venkateswara, venkateshwara, tirupati, govinda, बालाजी, वेंकटेश्वर",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "bhajan",
+    "kind": "content",
+    "name": {
+      "en": "Bhajan",
+      "hi": "भजन"
+    },
+    "aliases": [
+      "bhajan",
+      "bhajans",
+      "devotional songs",
+      "bhakti geet",
+      "भजन",
+      "भक्ति गीत"
+    ],
+    "color": "#F59F00",
+    "queries": {
+      "default": [
+        "bhajan",
+        "भजन",
+        "devotional bhajan hindi"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Hindu devotional bhajan",
+      "positiveKeywords": "bhajan, bhakti, devotional, भजन, भक्ति",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "kirtan",
+    "kind": "content",
+    "name": {
+      "en": "Kirtan",
+      "hi": "कीर्तन"
+    },
+    "aliases": [
+      "kirtan",
+      "sankirtan",
+      "naam jap",
+      "bhakti kirtan",
+      "कीर्तन",
+      "संकीर्तन"
+    ],
+    "color": "#FD7E14",
+    "queries": {
+      "default": [
+        "kirtan",
+        "कीर्तन",
+        "hare krishna kirtan"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Hindu devotional kirtan",
+      "positiveKeywords": "kirtan, sankirtan, naam, कीर्तन, संकीर्तन",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "aarti",
+    "kind": "content",
+    "name": {
+      "en": "Aarti",
+      "hi": "आरती"
+    },
+    "aliases": [
+      "aarti",
+      "arti",
+      "aarti sangrah",
+      "आरती",
+      "आरती संग्रह"
+    ],
+    "color": "#FF922B",
+    "queries": {
+      "default": [
+        "aarti",
+        "आरती",
+        "aarti sangrah"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Hindu devotional aarti",
+      "positiveKeywords": "aarti, arti, आरती",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "chalisa",
+    "kind": "content",
+    "name": {
+      "en": "Chalisa",
+      "hi": "चालीसा"
+    },
+    "aliases": [
+      "chalisa",
+      "chaalisa",
+      "chalisa path",
+      "चालीसा",
+      "चालीसा पाठ"
+    ],
+    "color": "#E8590C",
+    "queries": {
+      "default": [
+        "chalisa",
+        "चालीसा",
+        "chalisa path"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Hindu devotional chalisa",
+      "positiveKeywords": "chalisa, चालीसा",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "mantra",
+    "kind": "content",
+    "name": {
+      "en": "Mantra / Jaap",
+      "hi": "मंत्र / जाप"
+    },
+    "aliases": [
+      "mantra",
+      "jaap",
+      "japa",
+      "mantra jaap",
+      "om chanting",
+      "मंत्र",
+      "जाप",
+      "ॐ"
+    ],
+    "color": "#7048E8",
+    "queries": {
+      "default": [
+        "mantra jaap",
+        "मंत्र जाप",
+        "om namah shivay 108 times"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Hindu devotional mantra",
+      "positiveKeywords": "mantra, jaap, japa, chanting, मंत्र, जाप",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "stuti",
+    "kind": "content",
+    "name": {
+      "en": "Stuti",
+      "hi": "स्तुति"
+    },
+    "aliases": [
+      "stuti",
+      "stotra",
+      "stotram",
+      "stuti path",
+      "स्तुति",
+      "स्तोत्र"
+    ],
+    "color": "#5F3DC4",
+    "queries": {
+      "default": [
+        "stuti",
+        "स्तुति",
+        "stotram"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Hindu devotional stuti",
+      "positiveKeywords": "stuti, stotra, stotram, स्तुति, स्तोत्र",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "katha",
+    "kind": "content",
+    "name": {
+      "en": "Katha",
+      "hi": "कथा"
+    },
+    "aliases": [
+      "katha",
+      "vrat katha",
+      "pravachan",
+      "bhagwat katha",
+      "कथा",
+      "व्रत कथा",
+      "प्रवचन"
+    ],
+    "color": "#2B8A3E",
+    "queries": {
+      "default": [
+        "katha",
+        "कथा",
+        "vrat katha"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Hindu devotional katha",
+      "positiveKeywords": "katha, vrat, pravachan, कथा, व्रत, प्रवचन",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "morning-bhakti",
+    "kind": "content",
+    "name": {
+      "en": "Morning bhakti",
+      "hi": "सुबह की भक्ति"
+    },
+    "aliases": [
+      "morning bhajan",
+      "suprabhat",
+      "morning aarti",
+      "good morning bhakti",
+      "सुबह भजन",
+      "सुप्रभात"
+    ],
+    "color": "#FAB005",
+    "queries": {
+      "default": [
+        "morning bhajan",
+        "सुबह के भजन",
+        "suprabhatam"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Hindu morning devotional",
+      "positiveKeywords": "morning, suprabhat, bhajan, सुबह, सुप्रभात",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    }
+  },
+  {
+    "id": "status",
+    "kind": "content",
+    "name": {
+      "en": "Status",
+      "hi": "स्टेटस"
+    },
+    "aliases": [
+      "status",
+      "whatsapp status",
+      "short video",
+      "status video",
+      "स्टेटस",
+      "व्हाट्सएप स्टेटस"
+    ],
+    "color": "#2F9E44",
+    "queries": {
+      "default": [
+        "devotional status",
+        "भक्ति स्टेटस",
+        "bhakti whatsapp status"
+      ]
+    },
+    "filter": {
+      "focusGenre": "Hindu devotional status",
+      "positiveKeywords": "status, bhakti, devotional, स्टेटस, भक्ति",
+      "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
+      "threshold": 50
+    },
+    "maxDurationSec": 60
+  }
+]

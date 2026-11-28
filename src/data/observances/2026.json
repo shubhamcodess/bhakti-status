@@ -1,0 +1,1226 @@
+{
+  "_source": [
+    "Drik Panchang, New Delhi: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2026 and sibling pages purnimasidates, amavasyadates, pradoshdates, sankashti-chaturthi-dates, masik-shivaratri-dates (same ?year=2026) (fetched 2026-11-28)",
+    "Cross-check: https://www.freepanchang.org/festivals/2026/ for Ekadashi, Purnima, Amavasya (no disagreements; says it follows Drik). Pradosh, Sankashti and Masik Shivaratri are Drik only (Maha Shivaratri and Karwa Chauth matched)."
+  ],
+  "_notes": [
+    "Dates are New Delhi civil dates from Drik's vrat day (Sankashti uses moonrise, so other cities can differ by a day). Where Drik lists a Vaishnava/Gauna alternate Ekadashi the Smarta date is used.",
+    "2027 Mokshada (09 Dec) and Saphala (23 Dec) Ekadashi came from a summary of a truncated Drik page; freepanchang.org shows the same dates."
+  ],
+  "_checked": "2026-11-28",
+  "observances": [
+    {
+      "id": "pradosh-2026-01-01",
+      "type": "pradosh",
+      "date": "2026-01-01",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-01-03",
+      "type": "purnima",
+      "date": "2026-01-03",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-01-06",
+      "type": "sankashti",
+      "date": "2026-01-06",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-01-14",
+      "type": "ekadashi",
+      "date": "2026-01-14",
+      "name": {
+        "en": "Shattila Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-01-16",
+      "type": "masik-shivaratri",
+      "date": "2026-01-16",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "pradosh-2026-01-16",
+      "type": "pradosh",
+      "date": "2026-01-16",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-01-18",
+      "type": "amavasya",
+      "date": "2026-01-18",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-01-29",
+      "type": "ekadashi",
+      "date": "2026-01-29",
+      "name": {
+        "en": "Jaya Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-01-30",
+      "type": "pradosh",
+      "date": "2026-01-30",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-02-01",
+      "type": "purnima",
+      "date": "2026-02-01",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-02-05",
+      "type": "sankashti",
+      "date": "2026-02-05",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-02-13",
+      "type": "ekadashi",
+      "date": "2026-02-13",
+      "name": {
+        "en": "Vijaya Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-02-14",
+      "type": "pradosh",
+      "date": "2026-02-14",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-02-15",
+      "type": "masik-shivaratri",
+      "date": "2026-02-15",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-02-17",
+      "type": "amavasya",
+      "date": "2026-02-17",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-02-27",
+      "type": "ekadashi",
+      "date": "2026-02-27",
+      "name": {
+        "en": "Amalaki Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-03-01",
+      "type": "pradosh",
+      "date": "2026-03-01",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-03-03",
+      "type": "purnima",
+      "date": "2026-03-03",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-03-06",
+      "type": "sankashti",
+      "date": "2026-03-06",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-03-15",
+      "type": "ekadashi",
+      "date": "2026-03-15",
+      "name": {
+        "en": "Papamochani Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-03-16",
+      "type": "pradosh",
+      "date": "2026-03-16",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-03-17",
+      "type": "masik-shivaratri",
+      "date": "2026-03-17",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-03-18",
+      "type": "amavasya",
+      "date": "2026-03-18",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-03-29",
+      "type": "ekadashi",
+      "date": "2026-03-29",
+      "name": {
+        "en": "Kamada Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-03-30",
+      "type": "pradosh",
+      "date": "2026-03-30",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-04-02",
+      "type": "purnima",
+      "date": "2026-04-02",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-04-05",
+      "type": "sankashti",
+      "date": "2026-04-05",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-04-13",
+      "type": "ekadashi",
+      "date": "2026-04-13",
+      "name": {
+        "en": "Varuthini Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-04-15",
+      "type": "masik-shivaratri",
+      "date": "2026-04-15",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "pradosh-2026-04-15",
+      "type": "pradosh",
+      "date": "2026-04-15",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-04-17",
+      "type": "amavasya",
+      "date": "2026-04-17",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-04-27",
+      "type": "ekadashi",
+      "date": "2026-04-27",
+      "name": {
+        "en": "Mohini Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-04-28",
+      "type": "pradosh",
+      "date": "2026-04-28",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-05-01",
+      "type": "purnima",
+      "date": "2026-05-01",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-05-05",
+      "type": "sankashti",
+      "date": "2026-05-05",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-05-13",
+      "type": "ekadashi",
+      "date": "2026-05-13",
+      "name": {
+        "en": "Apara Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-05-14",
+      "type": "pradosh",
+      "date": "2026-05-14",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-05-15",
+      "type": "masik-shivaratri",
+      "date": "2026-05-15",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-05-16",
+      "type": "amavasya",
+      "date": "2026-05-16",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-05-27",
+      "type": "ekadashi",
+      "date": "2026-05-27",
+      "name": {
+        "en": "Padmini Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-05-28",
+      "type": "pradosh",
+      "date": "2026-05-28",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-05-31",
+      "type": "purnima",
+      "date": "2026-05-31",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-06-03",
+      "type": "sankashti",
+      "date": "2026-06-03",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-06-11",
+      "type": "ekadashi",
+      "date": "2026-06-11",
+      "name": {
+        "en": "Parama Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-06-12",
+      "type": "pradosh",
+      "date": "2026-06-12",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-06-13",
+      "type": "masik-shivaratri",
+      "date": "2026-06-13",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-06-14",
+      "type": "amavasya",
+      "date": "2026-06-14",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-06-25",
+      "type": "ekadashi",
+      "date": "2026-06-25",
+      "name": {
+        "en": "Nirjala Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-06-27",
+      "type": "pradosh",
+      "date": "2026-06-27",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-06-29",
+      "type": "purnima",
+      "date": "2026-06-29",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-07-03",
+      "type": "sankashti",
+      "date": "2026-07-03",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-07-10",
+      "type": "ekadashi",
+      "date": "2026-07-10",
+      "name": {
+        "en": "Yogini Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-07-12",
+      "type": "masik-shivaratri",
+      "date": "2026-07-12",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "pradosh-2026-07-12",
+      "type": "pradosh",
+      "date": "2026-07-12",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-07-14",
+      "type": "amavasya",
+      "date": "2026-07-14",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-07-25",
+      "type": "ekadashi",
+      "date": "2026-07-25",
+      "name": {
+        "en": "Devshayani Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-07-26",
+      "type": "pradosh",
+      "date": "2026-07-26",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-07-29",
+      "type": "purnima",
+      "date": "2026-07-29",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-08-02",
+      "type": "sankashti",
+      "date": "2026-08-02",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-08-09",
+      "type": "ekadashi",
+      "date": "2026-08-09",
+      "name": {
+        "en": "Kamika Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-08-10",
+      "type": "pradosh",
+      "date": "2026-08-10",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-08-11",
+      "type": "masik-shivaratri",
+      "date": "2026-08-11",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-08-12",
+      "type": "amavasya",
+      "date": "2026-08-12",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-08-23",
+      "type": "ekadashi",
+      "date": "2026-08-23",
+      "name": {
+        "en": "Shravana-Putrada Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-08-25",
+      "type": "pradosh",
+      "date": "2026-08-25",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-08-28",
+      "type": "purnima",
+      "date": "2026-08-28",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-08-31",
+      "type": "sankashti",
+      "date": "2026-08-31",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-09-07",
+      "type": "ekadashi",
+      "date": "2026-09-07",
+      "name": {
+        "en": "Aja Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-09-08",
+      "type": "pradosh",
+      "date": "2026-09-08",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-09-09",
+      "type": "masik-shivaratri",
+      "date": "2026-09-09",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-09-10",
+      "type": "amavasya",
+      "date": "2026-09-10",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-09-22",
+      "type": "ekadashi",
+      "date": "2026-09-22",
+      "name": {
+        "en": "Parsva Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-09-24",
+      "type": "pradosh",
+      "date": "2026-09-24",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-09-26",
+      "type": "purnima",
+      "date": "2026-09-26",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-09-29",
+      "type": "sankashti",
+      "date": "2026-09-29",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-10-06",
+      "type": "ekadashi",
+      "date": "2026-10-06",
+      "name": {
+        "en": "Indira Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-10-08",
+      "type": "masik-shivaratri",
+      "date": "2026-10-08",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "pradosh-2026-10-08",
+      "type": "pradosh",
+      "date": "2026-10-08",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-10-10",
+      "type": "amavasya",
+      "date": "2026-10-10",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-10-22",
+      "type": "ekadashi",
+      "date": "2026-10-22",
+      "name": {
+        "en": "Papankusha Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-10-23",
+      "type": "pradosh",
+      "date": "2026-10-23",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-10-26",
+      "type": "purnima",
+      "date": "2026-10-26",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-10-29",
+      "type": "sankashti",
+      "date": "2026-10-29",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-11-05",
+      "type": "ekadashi",
+      "date": "2026-11-05",
+      "name": {
+        "en": "Rama Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-11-06",
+      "type": "pradosh",
+      "date": "2026-11-06",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-11-07",
+      "type": "masik-shivaratri",
+      "date": "2026-11-07",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-11-08",
+      "type": "amavasya",
+      "date": "2026-11-08",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-11-20",
+      "type": "ekadashi",
+      "date": "2026-11-20",
+      "name": {
+        "en": "Devutthana Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-11-22",
+      "type": "pradosh",
+      "date": "2026-11-22",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-11-24",
+      "type": "purnima",
+      "date": "2026-11-24",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-11-27",
+      "type": "sankashti",
+      "date": "2026-11-27",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-12-04",
+      "type": "ekadashi",
+      "date": "2026-12-04",
+      "name": {
+        "en": "Utpanna Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-12-06",
+      "type": "pradosh",
+      "date": "2026-12-06",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "masik-shivaratri-2026-12-07",
+      "type": "masik-shivaratri",
+      "date": "2026-12-07",
+      "name": {
+        "en": "Masik Shivaratri",
+        "hi": "मासिक शिवरात्रि"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "amavasya-2026-12-08",
+      "type": "amavasya",
+      "date": "2026-12-08",
+      "name": {
+        "en": "Amavasya",
+        "hi": "अमावस्या"
+      },
+      "categoryIds": [
+        "shiva",
+        "shani-dev"
+      ]
+    },
+    {
+      "id": "ekadashi-2026-12-20",
+      "type": "ekadashi",
+      "date": "2026-12-20",
+      "name": {
+        "en": "Mokshada Ekadashi",
+        "hi": "एकादशी"
+      },
+      "categoryIds": [
+        "vishnu"
+      ]
+    },
+    {
+      "id": "pradosh-2026-12-21",
+      "type": "pradosh",
+      "date": "2026-12-21",
+      "name": {
+        "en": "Pradosh Vrat",
+        "hi": "प्रदोष व्रत"
+      },
+      "categoryIds": [
+        "shiva"
+      ]
+    },
+    {
+      "id": "purnima-2026-12-23",
+      "type": "purnima",
+      "date": "2026-12-23",
+      "name": {
+        "en": "Purnima",
+        "hi": "पूर्णिमा"
+      },
+      "categoryIds": [
+        "vishnu",
+        "shiva"
+      ]
+    },
+    {
+      "id": "sankashti-2026-12-26",
+      "type": "sankashti",
+      "date": "2026-12-26",
+      "name": {
+        "en": "Sankashti Chaturthi",
+        "hi": "संकष्टी चतुर्थी"
+      },
+      "categoryIds": [
+        "ganesh"
+      ]
+    }
+  ]
+}
