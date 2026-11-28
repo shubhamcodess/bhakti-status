@@ -1,0 +1,71 @@
+/* Design tokens. See docs/DESIGN.md. Method adapted from notch-porch's DESIGN_SYSTEM.md. */
+:root {
+  /* palette: saffron + gold on deep maroon */
+  --saffron: #f59f00;
+  --gold: #ffd43b;
+  --maroon: #3b0a0a;
+  --maroon-2: #511212;
+  --cream: #fff8e7;
+
+  /* semantic (dark is the default look) */
+  --bg: var(--maroon);
+  --surface: var(--maroon-2);
+  --surface-2: #6a1d1d;
+  --text: var(--cream);
+  --text-dim: #e6cfae;
+  --accent: var(--saffron);
+  --accent-text: #2a0707;
+  --focus: var(--gold);
+  --border: #7d2d2d;
+
+  /* spacing (4 px grid) */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px;
+  /* radii */
+  --r-1: 8px; --r-2: 14px; --r-3: 24px; --r-pill: 999px;
+  /* type scale: base 17px, large-text mode 20px */
+  --fs-base: 17px;
+  --fs-sm: 0.875rem; --fs-md: 1rem; --fs-lg: 1.25rem; --fs-xl: 1.625rem; --fs-hero: 2rem;
+  /* touch targets */
+  --tap: 48px;
+  --tabbar-h: 64px;
+
+  --font: system-ui, -apple-system, 'Noto Sans Devanagari', 'Noto Sans', Roboto, 'Segoe UI', sans-serif;
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-l: env(safe-area-inset-left, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: var(--cream);
+    --surface: #ffffff;
+    --surface-2: #ffeccc;
+    --text: #2a0707;
+    --text-dim: #6b3a2a;
+    --accent: #b45f06;
+    --accent-text: #ffffff;
+    --focus: #7a2e00;
+    --border: #e8c99b;
+  }
+}
+
+:root[data-text='large'] { --fs-base: 20px; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: var(--fs-base); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.5;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

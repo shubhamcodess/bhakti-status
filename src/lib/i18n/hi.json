@@ -1,0 +1,16 @@
+{
+  "app.name": "भक्ति स्टेटस",
+  "tab.today": "आज",
+  "tab.reels": "रील्स",
+  "tab.search": "खोजें",
+  "tab.saved": "सेव किए",
+  "today.title": "आज",
+  "today.empty": "आज के दर्शन जल्द आ रहे हैं।",
+  "reels.title": "रील्स",
+  "reels.empty": "रील्स यहाँ दिखेंगी।",
+  "search.title": "खोजें",
+  "search.empty": "भजन, देवता और त्योहार खोजें।",
+  "saved.title": "सेव किए",
+  "saved.empty": "आपके सेव किए वीडियो यहाँ दिखेंगे।",
+  "nav.label": "मुख्य मेनू"
+}

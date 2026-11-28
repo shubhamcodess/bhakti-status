@@ -1,0 +1,16 @@
+{
+  "app.name": "Bhakti Status",
+  "tab.today": "Today",
+  "tab.reels": "Reels",
+  "tab.search": "Search",
+  "tab.saved": "Saved",
+  "today.title": "Today",
+  "today.empty": "Today's darshan is coming soon.",
+  "reels.title": "Reels",
+  "reels.empty": "Reels will appear here.",
+  "search.title": "Search",
+  "search.empty": "Search bhajans, gods and festivals.",
+  "saved.title": "Saved",
+  "saved.empty": "Videos you save will appear here.",
+  "nav.label": "Main navigation"
+}
