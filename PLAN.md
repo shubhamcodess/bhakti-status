@@ -174,6 +174,8 @@ god-status-app/
 }
 ```
 
+Names that double as common words or personal names (ram, uma, hari, shyam, sai, mata, krishna, puri ...) go in an optional `filter.ambiguousKeywords` list. They count only together with a devotional signal. With no category (global search) the engine uses every deity's keywords and a threshold of 65, so a signal alone is not enough.
+
 Seed deities: Ganesh, Shiva, Parvati, Durga, Kali, Lakshmi, Saraswati, Vishnu, Krishna, Radha-Krishna, Ram, Hanuman, Sai Baba, Shani Dev, Surya Dev, Khatu Shyam, Santoshi Mata, Vaishno Devi, Jagannath, Vitthal, Murugan, Ayyappa, Balaji.
 
 Seed content types: Bhajan, Kirtan, Aarti, Chalisa, Mantra / Jaap, Stuti, Katha, Morning bhakti, Status (shorts under 60 s).

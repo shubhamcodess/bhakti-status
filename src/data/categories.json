@@ -153,7 +153,8 @@
     },
     "filter": {
       "focusGenre": "Parvati devotional",
-      "positiveKeywords": "parvati, gauri, uma, girija, पार्वती, गौरी",
+      "positiveKeywords": "parvati, gauri, girija, पार्वती, गौरी",
+      "ambiguousKeywords": "uma",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -211,7 +212,8 @@
     },
     "filter": {
       "focusGenre": "Durga devotional",
-      "positiveKeywords": "durga, ambe, mata, maa, sherawali, jagdamba, दुर्गा, अम्बे, माता",
+      "positiveKeywords": "durga, ambe, sherawali, jagdamba, दुर्गा, अम्बे",
+      "ambiguousKeywords": "mata, maa, माता",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -255,7 +257,8 @@
     },
     "filter": {
       "focusGenre": "Kali devotional",
-      "positiveKeywords": "kali, kaali, mahakali, maa, काली, महाकाली",
+      "positiveKeywords": "kali, kaali, mahakali, काली, महाकाली",
+      "ambiguousKeywords": "maa",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -403,7 +406,8 @@
     },
     "filter": {
       "focusGenre": "Vishnu devotional",
-      "positiveKeywords": "vishnu, narayan, hari, satyanarayan, विष्णु, नारायण",
+      "positiveKeywords": "vishnu, narayan, satyanarayan, विष्णु, नारायण",
+      "ambiguousKeywords": "hari",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -462,8 +466,9 @@
       ]
     },
     "filter": {
-      "focusGenre": "Krishna devotional",
-      "positiveKeywords": "krishna, kanha, kanhaiya, govind, gopal, murari, कृष्ण, कान्हा, कन्हैया",
+      "focusGenre": "Hindu devotional",
+      "positiveKeywords": "kanha, kanhaiya, govind, murari, कान्हा, कन्हैया",
+      "ambiguousKeywords": "krishna, gopal, कृष्ण",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -508,8 +513,9 @@
       ]
     },
     "filter": {
-      "focusGenre": "Radha Krishna devotional",
-      "positiveKeywords": "radha, radhe, krishna, shyam, राधा, राधे, कृष्ण",
+      "focusGenre": "Radha devotional",
+      "positiveKeywords": "radha, radhe, राधा, राधे",
+      "ambiguousKeywords": "krishna, shyam, कृष्ण",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -565,8 +571,9 @@
       ]
     },
     "filter": {
-      "focusGenre": "Ram devotional",
-      "positiveKeywords": "ram, shri ram, siya ram, raghunath, jai shree ram, राम, श्री राम, सियाराम",
+      "focusGenre": "Hindu devotional",
+      "positiveKeywords": "raghunath, raghupati, ramayan, ramcharitmanas, रघुनाथ, रामायण, रामचरितमानस",
+      "ambiguousKeywords": "ram, shri ram, siya ram, jai shree ram, राम, श्री राम, सियाराम",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -676,8 +683,9 @@
       ]
     },
     "filter": {
-      "focusGenre": "Sai Baba devotional",
-      "positiveKeywords": "sai, saibaba, shirdi, साईं, शिरडी",
+      "focusGenre": "Baba devotional",
+      "positiveKeywords": "saibaba, shirdi, शिरडी",
+      "ambiguousKeywords": "sai, साईं",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -778,7 +786,8 @@
     },
     "filter": {
       "focusGenre": "Surya Dev devotional",
-      "positiveKeywords": "surya, suryadev, aditya, सूर्य, आदित्य",
+      "positiveKeywords": "surya, suryadev, सूर्य",
+      "ambiguousKeywords": "aditya, आदित्य",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -825,8 +834,9 @@
       ]
     },
     "filter": {
-      "focusGenre": "Khatu Shyam devotional",
-      "positiveKeywords": "khatu, shyam, baba shyam, खाटू, श्याम",
+      "focusGenre": "Khatu devotional",
+      "positiveKeywords": "khatu, खाटू",
+      "ambiguousKeywords": "shyam, baba shyam, श्याम",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -870,7 +880,7 @@
       ]
     },
     "filter": {
-      "focusGenre": "Santoshi Mata devotional",
+      "focusGenre": "Santoshi devotional",
       "positiveKeywords": "santoshi, संतोषी",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
@@ -916,7 +926,8 @@
     },
     "filter": {
       "focusGenre": "Vaishno Devi devotional",
-      "positiveKeywords": "vaishno, mata, jai mata di, वैष्णो, माता",
+      "positiveKeywords": "vaishno, वैष्णो",
+      "ambiguousKeywords": "mata, jai mata di, माता",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -957,7 +968,8 @@
     },
     "filter": {
       "focusGenre": "Jagannath devotional",
-      "positiveKeywords": "jagannath, jagannatha, puri, जगन्नाथ",
+      "positiveKeywords": "jagannath, jagannatha, जगन्नाथ",
+      "ambiguousKeywords": "puri",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
@@ -1088,7 +1100,8 @@
     },
     "filter": {
       "focusGenre": "Ayyappa devotional",
-      "positiveKeywords": "ayyappa, ayyappan, sabarimala, swami, अय्यप्पा",
+      "positiveKeywords": "ayyappa, ayyappan, sabarimala, अय्यप्पा",
+      "ambiguousKeywords": "swami",
       "negativeKeywords": "prank, reaction, roast, comedy, news, vlog, item song, dj remix, trailer, gameplay",
       "threshold": 50
     }
